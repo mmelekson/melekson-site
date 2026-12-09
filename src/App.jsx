@@ -18,6 +18,8 @@ const ContactPage = lazy(() => import('./components/ContactPage'));
 const MethodologyPage = lazy(() => import('./components/MethodologyPage'));
 const AventuraWatchPage = lazy(() => import('./components/AventuraWatchPage'));
 const WatchBrief = lazy(() => import('./components/WatchBrief'));
+const District106Page = lazy(() => import('./components/District106Page'));
+const District106Update = lazy(() => import('./components/District106Update'));
 const WhoRepresentsPage = lazy(() => import('./components/WhoRepresentsPage'));
 const TeachingPage = lazy(() => import('./components/TeachingPage'));
 const HealthcareAiPage = lazy(() => import('./components/HealthcareAiPage'));
@@ -60,6 +62,8 @@ export default function App() {
             <Route path="/methodology" element={<MethodologyPage />} />
             <Route path="/aventura-watch" element={<AventuraWatchPage />} />
             <Route path="/aventura-watch/:slug" element={<WatchBrief />} />
+            <Route path="/district-106" element={<District106Page />} />
+            <Route path="/district-106/:slug" element={<District106Update />} />
             <Route path="/who-represents-aventura" element={<WhoRepresentsPage />} />
             <Route path="/teaching" element={<TeachingPage />} />
             <Route path="/healthcare-ai" element={<HealthcareAiPage />} />

@@ -17,6 +17,8 @@ import ContactPage from './components/ContactPage';
 import MethodologyPage from './components/MethodologyPage';
 import AventuraWatchPage from './components/AventuraWatchPage';
 import WatchBrief from './components/WatchBrief';
+import District106Page from './components/District106Page';
+import District106Update from './components/District106Update';
 import WhoRepresentsPage from './components/WhoRepresentsPage';
 import TeachingPage from './components/TeachingPage';
 import HealthcareAiPage from './components/HealthcareAiPage';
@@ -50,6 +52,8 @@ function Shell({ url }) {
           <Route path="/methodology" element={<MethodologyPage />} />
           <Route path="/aventura-watch" element={<AventuraWatchPage />} />
           <Route path="/aventura-watch/:slug" element={<WatchBrief />} />
+          <Route path="/district-106" element={<District106Page />} />
+          <Route path="/district-106/:slug" element={<District106Update />} />
           <Route path="/who-represents-aventura" element={<WhoRepresentsPage />} />
           <Route path="/teaching" element={<TeachingPage />} />
           <Route path="/healthcare-ai" element={<HealthcareAiPage />} />

@@ -62,7 +62,9 @@ export default function CommunityPage() {
 
         <p className="fade-in mt-10 text-sm text-warm-500">
           Civic reporting is separate: <Link to="/aventura-watch" className="text-accent hover:underline">Aventura Watch</Link>
-          {' and '}
+          {', '}
+          <Link to="/district-106" className="text-accent hover:underline">HD 106 Watch</Link>
+          {', and '}
           <Link to="/who-represents-aventura" className="text-accent hover:underline">Who Represents Aventura</Link>.
         </p>
       </div>

@@ -10,6 +10,7 @@ const items = [
     label: 'Civic',
     children: [
       { label: 'Aventura Watch', href: '/aventura-watch' },
+      { label: 'HD 106 Watch', href: '/district-106' },
       { label: 'Who Represents Aventura', href: '/who-represents-aventura' },
       { label: 'Methodology', href: '/methodology' },
     ],
@@ -44,7 +45,9 @@ export default function Nav() {
     setCivicOpen(false);
   };
 
-  const civicActive = items.find((item) => item.children)?.children.some((child) => child.href === pathname);
+  const civicActive = items
+    .find((item) => item.children)
+    ?.children.some((child) => pathname === child.href || pathname.startsWith(`${child.href}/`));
 
   return (
     <nav className="fixed top-0 left-0 right-0 z-50 border-b border-warm-200 bg-warm-50/95 backdrop-blur-sm">
@@ -82,7 +85,7 @@ export default function Nav() {
                           href={child.href}
                           role="menuitem"
                           onClick={(event) => go(event, child.href)}
-                          className={`block px-4 py-2 text-sm hover:bg-warm-50 ${pathname === child.href ? 'text-accent' : 'text-warm-700'}`}
+                          className={`block px-4 py-2 text-sm hover:bg-warm-50 ${pathname === child.href || pathname.startsWith(`${child.href}/`) ? 'text-accent' : 'text-warm-700'}`}
                         >
                           {child.label}
                         </a>
@@ -132,7 +135,7 @@ export default function Nav() {
                     key={child.href}
                     href={child.href}
                     onClick={(event) => go(event, child.href)}
-                    className={`block py-2 pl-3 text-sm ${pathname === child.href ? 'text-accent' : 'text-warm-700'}`}
+                    className={`block py-2 pl-3 text-sm ${pathname === child.href || pathname.startsWith(`${child.href}/`) ? 'text-accent' : 'text-warm-700'}`}
                   >
                     {child.label}
                   </a>
