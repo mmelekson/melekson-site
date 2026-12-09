@@ -4,6 +4,7 @@ const primary = [
   { label: 'Healthcare AI', href: '/healthcare-ai' },
   { label: 'Community', href: '/community' },
   { label: 'Aventura Watch', href: '/aventura-watch' },
+  { label: 'District 106', href: '/district-106' },
   { label: 'Contact', href: '/contact' },
 ];
 

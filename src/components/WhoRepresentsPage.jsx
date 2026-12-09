@@ -52,6 +52,15 @@ export default function WhoRepresentsPage() {
             <p className="mt-3 text-sm">
               <ExternalLink href={HOUSE_URL}>Official profile on flhouse.gov</ExternalLink>
             </p>
+            <p className="mt-3 text-sm text-warm-700">
+              Weekly notes on posts, bills, and votes:{' '}
+              <Link to="/district-106" className="text-accent hover:underline">District 106</Link>
+              {', '}
+              <Link to="/district-106/2026-12-07" className="text-accent hover:underline">
+                November 30 to December 7, 2026
+              </Link>
+              .
+            </p>
           </section>
 
           <section className="fade-in bg-white border border-warm-200 rounded-xl p-6">
@@ -93,7 +102,8 @@ export default function WhoRepresentsPage() {
 
         <p className="fade-in mt-10 text-sm text-warm-500">
           How this site uses these records is on the <Link to="/methodology" className="text-accent hover:underline">methodology page</Link>.
-          Meeting briefs will be posted on <Link to="/aventura-watch" className="text-accent hover:underline">Aventura Watch</Link>.
+          Meeting briefs are on <Link to="/aventura-watch" className="text-accent hover:underline">Aventura Watch</Link>.
+          Weekly notes on the House member are on <Link to="/district-106" className="text-accent hover:underline">District 106</Link>.
         </p>
       </div>
     </section>

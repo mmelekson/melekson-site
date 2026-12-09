@@ -225,6 +225,16 @@ const routes = [
     },
   },
   {
+    path: '/district-106',
+    expect: ['District 106 Watch — November 30 to December 7, 2026', 'methodology page'],
+    meta: {
+      title: 'District 106 — Myron Melekson',
+      description:
+        'A weekly record of public posts, filed bills, and recorded votes by Rep. Lucia Báez-Geller, Florida House District 106.',
+      canonical: `${SITE}/district-106`,
+    },
+  },
+  {
     path: '/who-represents-aventura',
     expect: ['Lucia Báez-Geller', 'Jason W. B. Pizzo', 'Howard S. Weinberg'],
     meta: {
@@ -235,6 +245,24 @@ const routes = [
     },
   },
 ];
+
+for (const update of content.district106?.updates || []) {
+  routes.push({
+    path: `/district-106/${update.slug}`,
+    expect: [
+      update.title,
+      'No filed bills were found as of December 7, 2026',
+      'https://www.flhouse.gov/Sections/Representatives/sponsoredbills.aspx?MemberId=5098&SessionId=126',
+      'https://x.com/repbaezgeller/status/2129692444224561211',
+      'Campaign statement, not an official record',
+    ],
+    meta: {
+      title: `${update.title} — Myron Melekson`,
+      description: update.excerpt || DEFAULT_DESCRIPTION,
+      canonical: `${SITE}/district-106/${update.slug}`,
+    },
+  });
+}
 
 for (const brief of content.aventuraWatch?.briefs || []) {
   routes.push({

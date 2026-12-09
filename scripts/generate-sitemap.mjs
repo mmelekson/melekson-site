@@ -27,6 +27,7 @@ const staticRoutes = [
   { path: '/contact', changefreq: 'monthly', priority: '0.6', lastmod: today },
   { path: '/methodology', changefreq: 'monthly', priority: '0.7', lastmod: today },
   { path: '/aventura-watch', changefreq: 'weekly', priority: '0.9', lastmod: today },
+  { path: '/district-106', changefreq: 'weekly', priority: '0.9', lastmod: today },
   { path: '/who-represents-aventura', changefreq: 'monthly', priority: '0.8', lastmod: today },
   { path: '/teaching', changefreq: 'monthly', priority: '0.8', lastmod: today },
   { path: '/healthcare-ai', changefreq: 'monthly', priority: '0.7', lastmod: today },
@@ -40,6 +41,13 @@ const briefRoutes = (content?.aventuraWatch?.briefs || []).map((brief) => ({
   lastmod: toIso(brief.date),
 }));
 
+const districtRoutes = (content?.district106?.updates || []).map((update) => ({
+  path: `/district-106/${update.slug}`,
+  changefreq: 'monthly',
+  priority: '0.8',
+  lastmod: toIso(update.date),
+}));
+
 const postRoutes = (content?.writing?.posts || []).map((p) => ({
   path: `/writing/${p.slug}`,
   changefreq: 'monthly',
@@ -47,7 +55,7 @@ const postRoutes = (content?.writing?.posts || []).map((p) => ({
   lastmod: toIso(p.date),
 }));
 
-const all = [...staticRoutes, ...briefRoutes, ...postRoutes];
+const all = [...staticRoutes, ...briefRoutes, ...districtRoutes, ...postRoutes];
 
 const body = all
   .map(
