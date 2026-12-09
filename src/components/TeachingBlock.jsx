@@ -7,7 +7,7 @@ export default function TeachingBlock() {
   return (
     <section id="teaching" className="py-16" ref={ref}>
       <div className="max-w-3xl mx-auto px-6">
-        <p className="fade-in text-sm font-medium text-warm-500 mb-3 tracking-wide uppercase">Teaching</p>
+        <p className="fade-in text-sm font-medium text-muted mb-3 tracking-wide uppercase">Teaching</p>
         <h2 className="fade-in font-heading text-3xl text-warm-900 mb-4">In the classroom</h2>
         <div className="fade-in space-y-4 text-warm-700 leading-relaxed text-lg">
           <p>

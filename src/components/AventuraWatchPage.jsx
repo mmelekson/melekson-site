@@ -22,7 +22,7 @@ export default function AventuraWatchPage() {
   return (
     <section className="min-h-screen pt-40 pb-20 bg-warm-50" ref={ref}>
       <div className="max-w-3xl mx-auto px-6">
-        <p className="fade-in text-sm font-medium text-warm-500 mb-3 tracking-wide uppercase">Series</p>
+        <p className="fade-in text-sm font-medium text-muted mb-3 tracking-wide uppercase">Series</p>
         <h1 className="fade-in font-heading text-4xl sm:text-5xl text-warm-900 mb-4">Aventura Watch</h1>
         <p className="fade-in text-warm-600 text-lg leading-relaxed mb-8">
           A brief within 72 hours of each Aventura City Commission meeting. It sticks to the record of that meeting.
@@ -46,7 +46,7 @@ export default function AventuraWatchPage() {
               <Link to={`/aventura-watch/${brief.slug}`} className="font-heading text-2xl text-warm-900 hover:text-accent">
                 {brief.title}
               </Link>
-              <p className="text-sm text-warm-500 mt-1">{brief.date}</p>
+              <p className="text-sm text-muted mt-1">{brief.date}</p>
             </li>
           ))}
         </ul>

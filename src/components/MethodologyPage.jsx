@@ -45,7 +45,7 @@ export default function MethodologyPage() {
   return (
     <section className="min-h-screen pt-40 pb-20 bg-warm-50" ref={ref}>
       <div className="max-w-3xl mx-auto px-6">
-        <p className="fade-in text-sm font-medium text-warm-500 mb-3 tracking-wide uppercase">Standards</p>
+        <p className="fade-in text-sm font-medium text-muted mb-3 tracking-wide uppercase">Standards</p>
         <h1 className="fade-in font-heading text-4xl sm:text-5xl text-warm-900 mb-4">Methodology & Corrections</h1>
         <p className="fade-in text-warm-600 text-lg leading-relaxed mb-10">
           This site reports what the public record says about Aventura. Party is not a reason to cover a matter, and it is not a reason to skip one. Nothing here asks you to support or oppose anyone.
@@ -104,7 +104,7 @@ export default function MethodologyPage() {
             <div className="overflow-x-auto border border-warm-200 rounded-xl bg-white">
               <table className="w-full text-sm text-left">
                 <caption className="sr-only">Corrections log</caption>
-                <thead className="text-warm-500 border-b border-warm-200">
+                <thead className="text-muted border-b border-warm-200">
                   <tr>
                     <th scope="col" className="px-4 py-3 font-medium">Date</th>
                     <th scope="col" className="px-4 py-3 font-medium">Page</th>
@@ -121,7 +121,7 @@ export default function MethodologyPage() {
             </div>
           </section>
 
-          <p className="fade-in text-sm text-warm-500">
+          <p className="fade-in text-sm text-muted">
             The series this method applies to is <Link to="/aventura-watch" className="text-accent hover:underline">Aventura Watch</Link>.
             Offices and official pages are listed on <Link to="/who-represents-aventura" className="text-accent hover:underline">Who Represents Aventura</Link>.
           </p>

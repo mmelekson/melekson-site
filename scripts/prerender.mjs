@@ -11,7 +11,8 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 const DIST = resolve(__dirname, '../dist');
 const SSR_OUT = resolve(__dirname, '../dist-ssr');
 const SITE = 'https://melekson.com';
-const DEFAULT_IMAGE = `${SITE}/myron-hero-1600.jpg`;
+const DEFAULT_IMAGE = `${SITE}/og/default.png`;
+const DEFAULT_IMAGE_ALT = 'Myron Melekson, Founder and CEO of Mpower';
 const DEFAULT_DESCRIPTION =
   'Myron Melekson is an Aventura community builder, a voice on AI and the economy, and a fact-first civic reporter. Board of Directors, Greater North Miami Chamber of Commerce.';
 
@@ -33,7 +34,7 @@ function esc(s) {
 }
 
 function ogImageUrl(post) {
-  return post.image || DEFAULT_IMAGE;
+  return `${SITE}/og/writing/${post.slug}.png`;
 }
 
 function apply(html, meta) {
@@ -43,6 +44,8 @@ function apply(html, meta) {
   const ogTitle = esc(meta.ogTitle || meta.title);
   const ogDesc = esc(meta.ogDescription || meta.description);
   const ogImage = meta.ogImage || DEFAULT_IMAGE;
+  const ogType = meta.ogType || 'website';
+  const imageAlt = esc(meta.imageAlt || DEFAULT_IMAGE_ALT);
 
   return html
     .replace(/<title>[^<]*<\/title>/, `<title>${title}</title>`)
@@ -68,12 +71,20 @@ function apply(html, meta) {
       `<meta property="og:image" content="${ogImage}"`
     )
     .replace(
+      /<meta property="og:type" content="[^"]*"/,
+      `<meta property="og:type" content="${ogType}"`
+    )
+    .replace(
       /<meta property="og:image:width" content="[^"]*"/,
-      `<meta property="og:image:width" content="1600"`
+      `<meta property="og:image:width" content="1200"`
     )
     .replace(
       /<meta property="og:image:height" content="[^"]*"/,
-      `<meta property="og:image:height" content="1600"`
+      `<meta property="og:image:height" content="630"`
+    )
+    .replace(
+      /<meta property="og:image:alt" content="[^"]*"/,
+      `<meta property="og:image:alt" content="${imageAlt}"`
     )
     .replace(
       /<meta name="twitter:title" content="[^"]*"/,
@@ -116,7 +127,7 @@ const routes = [
   },
   {
     path: '/about',
-    expect: ['Greater North Miami Chamber of Commerce', 'Zebra Technologies', 'founded 2022', 'mpoweragents.ai', 'wonderful wife, two boys, and a dog'],
+    expect: ['Greater North Miami Chamber of Commerce', 'Zebra Technologies', 'founded 2022', 'mpoweragents.ai', 'wonderful wife, two boys, and a dog', 'FAQPage', 'hosted at Picadillo in North Miami'],
     meta: {
       title: 'About Myron Melekson — Aventura community builder',
       description:
@@ -156,7 +167,7 @@ const routes = [
   },
   {
     path: '/updates',
-    expect: ['Hack Aventura', 'Ran in June 2026 with Aventura Charter High School'],
+    expect: ['Hack Aventura', 'hosted at Picadillo in North Miami'],
     meta: {
       title: 'Updates — Myron Melekson',
       description:
@@ -216,7 +227,7 @@ const routes = [
   },
   {
     path: '/community',
-    expect: ['Board of Directors, Greater North Miami Chamber of Commerce', 'Aventura Marketing Council', 'Ran in June 2026 with Aventura Charter High School'],
+    expect: ['Board of Directors, Greater North Miami Chamber of Commerce', 'Aventura Marketing Council', 'hosted at Picadillo in North Miami'],
     meta: {
       title: 'Community — Myron Melekson',
       description:
@@ -251,12 +262,14 @@ for (const brief of content.aventuraWatch?.briefs || []) {
 for (const post of content.writing?.posts || []) {
   routes.push({
     path: `/writing/${post.slug}`,
-    expect: [post.title],
+    expect: [post.title, 'BlogPosting', `${SITE}/writing/${post.slug}`],
     meta: {
       title: `${post.title} — Myron Melekson`,
       description: post.excerpt || DEFAULT_DESCRIPTION,
       canonical: `${SITE}/writing/${post.slug}`,
       ogImage: ogImageUrl(post),
+      ogType: 'article',
+      imageAlt: `${post.title} — Myron Melekson`,
     },
   });
 }

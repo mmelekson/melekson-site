@@ -13,7 +13,7 @@ export default function Moments() {
         <h2 className="fade-in font-heading text-3xl sm:text-4xl text-warm-900 mb-2">
           {moments.heading}
         </h2>
-        <p className="fade-in text-warm-500 mb-10 text-lg">
+        <p className="fade-in text-muted mb-10 text-lg">
           {moments.subheading}
         </p>
 
@@ -29,7 +29,7 @@ export default function Moments() {
                 className="w-full object-cover"
               />
               {photo.caption && (
-                <p className="text-xs text-warm-500 mt-2 px-1">{photo.caption}</p>
+                <p className="text-xs text-muted mt-2 px-1">{photo.caption}</p>
               )}
             </div>
           ))}

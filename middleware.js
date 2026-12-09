@@ -2,8 +2,11 @@ export const config = {
   matcher: ['/writing/:slug*'],
 };
 
+// Social preview bots only. Search crawlers (Googlebot, Bingbot, Applebot, and
+// anything else) fall through to the prerendered article, including the body
+// and BlogPosting JSON-LD. Do not add them back here.
 const BOT_PATTERN =
-  /facebookexternalhit|twitterbot|linkedinbot|slackbot|telegrambot|whatsapp|discord|googlebot|bingbot|rogerbot|embedly|quora|outbrain|pinterest|flipboard|nuzzel|vkShare|Applebot/i;
+  /facebookexternalhit|twitterbot|linkedinbot|slackbot|telegrambot|whatsapp|discord|rogerbot|embedly|quora|outbrain|pinterest|flipboard|nuzzel|vkShare/i;
 
 const posts = [
   {
@@ -105,7 +108,7 @@ export default function middleware(request) {
   const title = escape(`${post.title} — Myron Melekson`);
   const description = escape(post.excerpt);
   const canonical = `https://melekson.com/writing/${post.slug}`;
-  const image = 'https://melekson.com/myron-hero.png';
+  const image = `https://melekson.com/og/writing/${post.slug}.png`;
 
   const html = `<!DOCTYPE html>
 <html lang="en">
@@ -118,6 +121,9 @@ export default function middleware(request) {
   <meta property="og:description" content="${description}">
   <meta property="og:url" content="${canonical}">
   <meta property="og:image" content="${image}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="${title}">
   <meta property="og:site_name" content="Myron Melekson">
   <meta property="article:author" content="Myron Melekson">
   <meta name="twitter:card" content="summary_large_image">

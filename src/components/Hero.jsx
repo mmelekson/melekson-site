@@ -16,7 +16,7 @@ export default function Hero() {
           className="mx-auto aspect-square w-full max-w-sm rounded-2xl object-cover object-top shadow-md md:col-start-2 md:max-w-none"
         />
         <div className="md:col-start-1 md:row-start-1">
-          <p className="mb-3 text-sm font-medium uppercase tracking-wide text-warm-500">Myron Melekson</p>
+          <p className="mb-3 text-sm font-medium uppercase tracking-wide text-muted">Myron Melekson</p>
           <h1 className="font-heading text-4xl leading-tight text-warm-900 sm:text-5xl">
             I don't wait for the future I want to live in.
           </h1>
