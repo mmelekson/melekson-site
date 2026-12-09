@@ -13,7 +13,7 @@ function ReviewCard({ item }) {
       <div className="border-t border-warm-200 pt-4">
         <p className="font-heading text-warm-900 text-sm font-medium">{item.name}</p>
         <p className="text-xs text-accent mt-0.5">{item.role}</p>
-        <p className="text-xs text-warm-400 mt-0.5">{item.industry}</p>
+        <p className="text-xs text-muted mt-0.5">{item.industry}</p>
       </div>
     </div>
   );
@@ -63,11 +63,11 @@ export default function ReviewsPage() {
   return (
     <section className="min-h-screen pt-32 pb-20 bg-warm-50" ref={ref}>
         <div className="max-w-5xl mx-auto px-6">
-          <p className="fade-in text-sm font-medium text-warm-500 mb-3 tracking-wide uppercase">Reviews</p>
+          <p className="fade-in text-sm font-medium text-muted mb-3 tracking-wide uppercase">Reviews</p>
           <h1 className="fade-in font-heading text-4xl sm:text-5xl text-warm-900 mb-3">
             {testimonials.heading}
           </h1>
-          <p className="fade-in text-warm-500 mb-12 text-lg">
+          <p className="fade-in text-muted mb-12 text-lg">
             {testimonials.subheading}
           </p>
 
@@ -88,7 +88,7 @@ export default function ReviewsPage() {
             <div className="flex items-center justify-center gap-6">
               <button
                 onClick={prev}
-                className="text-warm-400 hover:text-warm-900 transition-colors p-2 text-xl"
+                className="text-muted hover:text-warm-900 transition-colors p-2 text-xl"
                 aria-label="Previous"
               >
                 ←
@@ -105,7 +105,7 @@ export default function ReviewsPage() {
               </div>
               <button
                 onClick={next}
-                className="text-warm-400 hover:text-warm-900 transition-colors p-2 text-xl"
+                className="text-muted hover:text-warm-900 transition-colors p-2 text-xl"
                 aria-label="Next"
               >
                 →

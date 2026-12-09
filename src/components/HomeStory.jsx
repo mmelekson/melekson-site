@@ -98,7 +98,7 @@ export default function HomeStory() {
             {timeline.map((item) => (
               <li key={item.when + item.what} className="relative">
                 <span className="absolute -left-[1.65rem] top-1.5 h-2.5 w-2.5 rounded-full bg-accent" />
-                <p className="text-xs font-medium uppercase tracking-wide text-warm-400">{item.when}</p>
+                <p className="text-xs font-medium uppercase tracking-wide text-muted">{item.when}</p>
                 <p className="text-warm-800">{item.what}</p>
               </li>
             ))}

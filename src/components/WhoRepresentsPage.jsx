@@ -37,7 +37,7 @@ export default function WhoRepresentsPage() {
   return (
     <section className="min-h-screen pt-40 pb-20 bg-warm-50" ref={ref}>
       <div className="max-w-3xl mx-auto px-6">
-        <p className="fade-in text-sm font-medium text-warm-500 mb-3 tracking-wide uppercase">Reference</p>
+        <p className="fade-in text-sm font-medium text-muted mb-3 tracking-wide uppercase">Reference</p>
         <h1 className="fade-in font-heading text-4xl sm:text-5xl text-warm-900 mb-4">Who Represents Aventura</h1>
         <p className="fade-in text-warm-600 text-lg leading-relaxed mb-10">
           Aventura residents are represented at city hall and in the Florida Legislature. This page names the offices and links to the official pages. It does not score, rank, or characterize anyone.
@@ -76,14 +76,14 @@ export default function WhoRepresentsPage() {
               {commissioners.map((person) => (
                 <li key={person.seat}>
                   <ExternalLink href={CITY_URL}>{person.name}</ExternalLink>
-                  <span className="text-warm-500"> — Commissioner, {person.seat}</span>
+                  <span className="text-muted"> — Commissioner, {person.seat}</span>
                 </li>
               ))}
             </ul>
             <p className="text-warm-600 text-sm leading-relaxed">
               The city describes a commission-manager government. The City Commission is the legislative body. The mayor presides at meetings and casts a vote with the same weight as any commissioner. The city manager is the chief executive and runs day-to-day operations.
             </p>
-            <p className="mt-3 text-sm text-warm-500">
+            <p className="mt-3 text-sm text-muted">
               Roster checked against{' '}
               <ExternalLink href={CITY_URL}>cityofaventura.com/200/City-Commission</ExternalLink>{' '}
               on November 17, 2026.
@@ -91,7 +91,7 @@ export default function WhoRepresentsPage() {
           </section>
         </div>
 
-        <p className="fade-in mt-10 text-sm text-warm-500">
+        <p className="fade-in mt-10 text-sm text-muted">
           How this site uses these records is on the <Link to="/methodology" className="text-accent hover:underline">methodology page</Link>.
           Meeting briefs will be posted on <Link to="/aventura-watch" className="text-accent hover:underline">Aventura Watch</Link>.
         </p>

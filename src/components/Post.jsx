@@ -2,6 +2,8 @@ import { useParams, Link } from 'react-router-dom';
 import { useEffect } from 'react';
 import { useSEO } from '../hooks/useSEO';
 import { content } from '../data/content';
+import { postOgImage, postsNewestFirst, toIsoDate } from '../lib/posts';
+import JsonLd from './JsonLd';
 
 function readingTime(body) {
   const words = body.join(' ').split(/\s+/).length;
@@ -18,16 +20,22 @@ const categoryColor = {
 
 export default function Post() {
   const { slug } = useParams();
-  const posts = content.writing.posts;
+  const posts = postsNewestFirst(content.writing.posts);
   const index = posts.findIndex((p) => p.slug === slug);
   const post = posts[index];
   const prev = index > 0 ? posts[index - 1] : null;
   const next = index < posts.length - 1 ? posts[index + 1] : null;
 
   const title = post ? `${post.title} — Myron Melekson` : 'Myron Melekson';
-  const canonical = post ? `https://melekson.com/writing/${post.slug}` : 'https://melekson.com';
+  const canonical = post ? `https://melekson.com/writing/${post.slug}` : 'https://melekson.com/writing';
+  const published = post ? toIsoDate(post.date) : undefined;
+  const image = post ? postOgImage(post.slug) : undefined;
 
-  useSEO(post ? { title, description: post.excerpt, ogUrl: canonical } : {});
+  useSEO(
+    post
+      ? { title, description: post.excerpt, ogUrl: canonical, ogImage: image, ogType: 'article' }
+      : { title: 'Writing — Myron Melekson', ogUrl: 'https://melekson.com/writing' }
+  );
 
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -38,8 +46,8 @@ export default function Post() {
       <div className="min-h-screen flex items-center justify-center">
         <div className="text-center">
           <p className="font-heading text-2xl text-warm-900 mb-4">Post not found</p>
-          <Link to="/" className="text-accent hover:text-accent-light font-medium">
-            &larr; Back home
+          <Link to="/writing" className="text-accent hover:text-accent-light font-medium">
+            &larr; All writing
           </Link>
         </div>
       </div>
@@ -49,15 +57,31 @@ export default function Post() {
   const minutes = readingTime(post.body);
   const linkedInShare = `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(canonical)}`;
 
+  const articleSchema = {
+    '@context': 'https://schema.org',
+    '@type': ['Article', 'BlogPosting'],
+    headline: post.title,
+    description: post.excerpt,
+    datePublished: published,
+    author: {
+      '@type': 'Person',
+      name: 'Myron Melekson',
+      url: 'https://melekson.com',
+    },
+    url: canonical,
+    mainEntityOfPage: canonical,
+    image,
+  };
+
   return (
     <>
-
+      <JsonLd data={articleSchema} />
       <article className="min-h-screen pt-28 pb-20">
         <div className="max-w-2xl mx-auto px-6">
           {/* Back link */}
           <Link
-            to="/#writing"
-            className="inline-flex items-center gap-2 text-sm text-warm-500 hover:text-accent transition-colors mb-10 block"
+            to="/writing"
+            className="inline-flex items-center gap-2 text-sm text-muted hover:text-accent transition-colors mb-10 block"
           >
             &larr; All writing
           </Link>
@@ -65,16 +89,16 @@ export default function Post() {
           {/* Header */}
           <div className="mb-10">
             <div className="flex items-center gap-3 mb-4 flex-wrap">
-              <span className="text-sm text-warm-400">{post.date}</span>
+              <span className="text-sm text-muted">{post.date}</span>
               <span className={`text-xs font-medium px-2.5 py-0.5 rounded-full ${categoryColor[post.category] || 'bg-warm-100 text-warm-600'}`}>
                 {post.category}
               </span>
-              <span className="text-xs text-warm-400">{minutes} min read</span>
+              <span className="text-xs text-muted">{minutes} min read</span>
             </div>
             <h1 className="font-heading text-4xl sm:text-5xl text-warm-900 leading-tight mb-4">
               {post.title}
             </h1>
-            <p className="text-warm-500 text-lg">{content.nav.name}</p>
+            <p className="text-muted text-lg">{content.nav.name}</p>
           </div>
 
           <hr className="border-warm-200 mb-10" />
@@ -134,7 +158,7 @@ export default function Post() {
                   to={`/writing/${prev.slug}`}
                   className="group flex flex-col gap-1 p-4 rounded-xl border border-warm-200 hover:border-accent/40 transition-colors"
                 >
-                  <span className="text-xs text-warm-400 uppercase tracking-wide">&larr; Previous</span>
+                  <span className="text-xs text-muted uppercase tracking-wide">&larr; Previous</span>
                   <span className="font-heading text-warm-900 text-sm group-hover:text-accent transition-colors leading-snug">
                     {prev.title}
                   </span>
@@ -145,7 +169,7 @@ export default function Post() {
                   to={`/writing/${next.slug}`}
                   className={`group flex flex-col gap-1 p-4 rounded-xl border border-warm-200 hover:border-accent/40 transition-colors ${!prev ? 'sm:col-start-2' : ''}`}
                 >
-                  <span className="text-xs text-warm-400 uppercase tracking-wide text-right">Next &rarr;</span>
+                  <span className="text-xs text-muted uppercase tracking-wide text-right">Next &rarr;</span>
                   <span className="font-heading text-warm-900 text-sm group-hover:text-accent transition-colors leading-snug text-right">
                     {next.title}
                   </span>

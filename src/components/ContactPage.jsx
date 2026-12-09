@@ -28,7 +28,7 @@ function useFormState() {
 }
 
 const fieldClass =
-  'w-full px-4 py-2.5 rounded-lg border border-warm-200 bg-white text-warm-900 text-sm focus:outline-none focus:border-accent placeholder:text-warm-400';
+  'w-full px-4 py-2.5 rounded-lg border border-warm-200 bg-white text-warm-900 text-sm focus:outline-none focus:border-accent placeholder:text-muted';
 
 export default function ContactPage() {
   const ref = useFadeIn();
@@ -44,7 +44,7 @@ export default function ContactPage() {
   return (
     <section className="min-h-screen pt-40 pb-20 bg-warm-50" ref={ref}>
       <div className="max-w-3xl mx-auto px-6">
-        <p className="fade-in text-sm font-medium text-warm-500 mb-3 tracking-wide uppercase">Contact</p>
+        <p className="fade-in text-sm font-medium text-muted mb-3 tracking-wide uppercase">Contact</p>
         <h1 className="fade-in font-heading text-4xl sm:text-5xl text-warm-900 mb-4">Get in touch</h1>
         <p className="fade-in text-warm-600 text-lg leading-relaxed mb-12">
           For a question, a correction, or a reply from an official named in a brief, use the form or email{' '}
