@@ -260,7 +260,7 @@ for (const update of content.district106?.updates || []) {
     ],
     meta: {
       title: `${update.title} — Myron Melekson`,
-      description: update.excerpt || DEFAULT_DESCRIPTION,
+      description: update.description || update.excerpt || DEFAULT_DESCRIPTION,
       canonical: `${SITE}/district-106/${update.slug}`,
     },
   });
