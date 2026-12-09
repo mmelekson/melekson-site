@@ -18,7 +18,7 @@ export const content = {
       { label: "Healthcare AI", href: "/healthcare-ai", row: "civic" },
       { label: "Community", href: "/community", row: "civic" },
       { label: "Aventura Watch", href: "/aventura-watch", row: "civic" },
-      { label: "District 106", href: "/district-106", row: "civic" },
+      { label: "HD 106 Watch", href: "/district-106", row: "civic" },
       { label: "Who Represents Aventura", href: "/who-represents-aventura", row: "civic" },
       { label: "Methodology", href: "/methodology", row: "civic" },
       { label: "Contact", href: "/contact", row: "civic" },

@@ -226,11 +226,11 @@ const routes = [
   },
   {
     path: '/district-106',
-    expect: ['District 106 Watch — November 30 to December 7, 2026', 'methodology page'],
+    expect: ['A quiet week in House District 106', 'HD 106 Watch', 'methodology page'],
     meta: {
-      title: 'District 106 — Myron Melekson',
+      title: 'HD 106 Watch — Myron Melekson',
       description:
-        'A weekly record of public posts, filed bills, and recorded votes by Rep. Lucia Báez-Geller, Florida House District 106.',
+        'Weekly notes on Florida House District 106: what Rep. Lucia Báez-Geller did, what is on the record, and what it means for the district.',
       canonical: `${SITE}/district-106`,
     },
   },
@@ -251,10 +251,12 @@ for (const update of content.district106?.updates || []) {
     path: `/district-106/${update.slug}`,
     expect: [
       update.title,
-      'No filed bills were found as of December 7, 2026',
+      'My take',
+      'BlogPosting',
       'https://www.flhouse.gov/Sections/Representatives/sponsoredbills.aspx?MemberId=5098&SessionId=126',
       'https://x.com/repbaezgeller/status/2129692444224561211',
-      'Campaign statement, not an official record',
+      'campaign statement',
+      'Myron is considering a future run for this seat',
     ],
     meta: {
       title: `${update.title} — Myron Melekson`,

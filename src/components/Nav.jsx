@@ -10,7 +10,7 @@ const items = [
     label: 'Civic',
     children: [
       { label: 'Aventura Watch', href: '/aventura-watch' },
-      { label: 'District 106', href: '/district-106' },
+      { label: 'HD 106 Watch', href: '/district-106' },
       { label: 'Who Represents Aventura', href: '/who-represents-aventura' },
       { label: 'Methodology', href: '/methodology' },
     ],
