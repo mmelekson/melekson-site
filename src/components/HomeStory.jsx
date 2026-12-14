@@ -1,4 +1,6 @@
 import { Link } from 'react-router-dom';
+import { careerPhotos, homeMoments } from '../data/photos';
+import { PhotoFigure } from './SitePhoto';
 
 const credentials = [
   'Board of Directors, Greater North Miami Chamber of Commerce',
@@ -91,6 +93,22 @@ export default function HomeStory() {
         </div>
       </section>
 
+      <section className="bg-warm-50 py-16">
+        <div className="mx-auto max-w-5xl px-6">
+          <h2 className="font-heading text-3xl text-warm-900">Recent moments</h2>
+          <div className="mt-8 flex items-start gap-3 overflow-x-auto snap-x snap-mandatory pb-2 no-scrollbar sm:grid sm:grid-cols-2 sm:overflow-visible lg:grid-cols-3">
+            {homeMoments.map((photo) => (
+              <PhotoFigure
+                key={photo.id}
+                photo={photo}
+                sizes="(min-width: 1024px) 320px, (min-width: 640px) 45vw, 78vw"
+                className="w-[78%] shrink-0 snap-start sm:w-auto"
+              />
+            ))}
+          </div>
+        </div>
+      </section>
+
       <section className="bg-white py-16">
         <div className="mx-auto max-w-3xl px-6">
           <h2 className="font-heading text-3xl text-warm-900">Career</h2>
@@ -103,6 +121,15 @@ export default function HomeStory() {
               </li>
             ))}
           </ol>
+          <div className="mt-10 grid grid-cols-2 gap-4 sm:grid-cols-4">
+            {careerPhotos.map((photo) => (
+              <PhotoFigure
+                key={photo.id}
+                photo={photo}
+                sizes="(min-width: 640px) 180px, 45vw"
+              />
+            ))}
+          </div>
         </div>
       </section>
     </>

@@ -2,6 +2,8 @@ import { Link } from 'react-router-dom';
 import { useFadeIn } from '../hooks/useFadeIn';
 import { useSEO } from '../hooks/useSEO';
 import JsonLd from './JsonLd';
+import { aboutCouple } from '../data/photos';
+import { SitePhoto } from './SitePhoto';
 
 const faqSchema = {
   "@context": "https://schema.org",
@@ -106,6 +108,15 @@ export default function AboutPage() {
               <div className="space-y-4 text-warm-600 leading-relaxed">
                 <p>My career started in enterprise technology — channel sales and partner roles at Arrow Electronics and Zebra Technologies — where I learned how big companies actually buy, sell, and scale. I grew up in Glenview, Illinois and later spent several years in Israel: an MBA at Technion — Israel Institute of Technology and co-founding Q-IT, an automated scheduling startup that raised $150K in seed funding.</p>
                 <p>I grew up in Glenview, Illinois. I hold an MBA from Technion — Israel Institute of Technology, a BS from Purdue, and a certificate in Behavioral Economics from Yale. I have a wonderful wife, two boys, and a dog, and I care deeply about my community and keeping it safe.</p>
+                <figure className="w-40 sm:w-44">
+                  <SitePhoto
+                    id={aboutCouple.id}
+                    alt={aboutCouple.alt}
+                    sizes="176px"
+                    className="h-auto w-full rounded-2xl bg-warm-100"
+                  />
+                  <figcaption className="mt-2 text-sm text-warm-700">{aboutCouple.caption}</figcaption>
+                </figure>
                 <p>After returning to the US, I led growth and operations at companies across real estate, technology, and financial services.</p>
               </div>
             </div>
