@@ -182,6 +182,11 @@ export const photos = {
     caption: 'July 2019',
     alt: 'Myron Melekson with his wife, July 2019.',
   },
+  'headshot-2026-ceo-desk': {
+    id: 'headshot-2026-ceo-desk',
+    caption: 'February 11, 2026',
+    alt: 'Myron Melekson seated at his desk with a CEO nameplate.',
+  },
 };
 
 const pick = (id) => photos[id];
@@ -229,4 +234,5 @@ export const communityPhotos = [
 
 export const radioPhotos = ['radio-usa-2025-studio-mic', 'radio-usa-2025-with-cohost'].map(pick);
 export const aboutCouple = photos['personal-couple-fountain-2019'];
+export const aboutDesk = photos['headshot-2026-ceo-desk'];
 export const heroPhoto = photos['emerge-2024-on-stage'];

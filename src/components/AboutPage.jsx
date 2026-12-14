@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom';
 import { useFadeIn } from '../hooks/useFadeIn';
 import { useSEO } from '../hooks/useSEO';
 import JsonLd from './JsonLd';
-import { aboutCouple } from '../data/photos';
+import { aboutCouple, aboutDesk } from '../data/photos';
 import { SitePhoto } from './SitePhoto';
 
 const faqSchema = {
@@ -123,12 +123,23 @@ export default function AboutPage() {
 
             <div>
               <h2 className="font-heading text-2xl text-warm-900 mb-4">Credentials</h2>
-              <ul className="space-y-2 text-warm-600">
+              <div className="flex flex-col gap-6 sm:flex-row sm:items-start">
+              <ul className="space-y-2 text-warm-600 flex-1">
                 <li className="flex items-center gap-3"><span className="w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0" />MBA — Technion — Israel Institute of Technology</li>
                 <li className="flex items-center gap-3"><span className="w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0" />BS — Purdue University</li>
                 <li className="flex items-center gap-3"><span className="w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0" />Behavioral Economics Certificate — Yale School of Management</li>
                 <li className="flex items-center gap-3"><span className="w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0" />Board of Directors, Greater North Miami Chamber of Commerce</li>
               </ul>
+              <figure className="w-36 shrink-0">
+                <SitePhoto
+                  id={aboutDesk.id}
+                  alt={aboutDesk.alt}
+                  sizes="144px"
+                  className="h-auto w-full rounded-2xl bg-warm-100"
+                />
+                <figcaption className="mt-2 text-sm text-warm-700">{aboutDesk.caption}</figcaption>
+              </figure>
+              </div>
             </div>
 
             <div>

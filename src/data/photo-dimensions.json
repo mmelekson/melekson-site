@@ -608,5 +608,21 @@
         "height": 960
       }
     ]
+  },
+  "headshot-2026-ceo-desk": {
+    "width": 1024,
+    "height": 1536,
+    "renditions": [
+      {
+        "long": 800,
+        "width": 533,
+        "height": 800
+      },
+      {
+        "long": 1536,
+        "width": 1024,
+        "height": 1536
+      }
+    ]
   }
 }
