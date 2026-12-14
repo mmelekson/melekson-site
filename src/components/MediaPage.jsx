@@ -1,6 +1,8 @@
 import { content } from '../data/content';
+import { radioPhotos } from '../data/photos';
 import { useFadeIn } from '../hooks/useFadeIn';
 import { useSEO } from '../hooks/useSEO';
+import { PhotoFigure } from './SitePhoto';
 
 const typeLabel = {
   video: 'Video',
@@ -59,6 +61,20 @@ export default function MediaPage() {
         <p className="fade-in text-muted mb-12 text-lg max-w-2xl">
           {media.subheading}
         </p>
+
+        <div className="mb-12 max-w-3xl">
+          <h2 className="font-heading text-2xl text-warm-900">Radio USA</h2>
+          <p className="mt-2 text-warm-700">I sat for an interview on August 6, 2025.</p>
+          <div className="mt-6 grid gap-6 sm:grid-cols-2">
+            {radioPhotos.map((photo) => (
+              <PhotoFigure
+                key={photo.id}
+                photo={photo}
+                sizes="(min-width: 640px) 360px, 100vw"
+              />
+            ))}
+          </div>
+        </div>
 
         <div className="grid md:grid-cols-2 gap-6">
           {media.items.map((item, i) => (

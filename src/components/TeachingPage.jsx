@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
-import { content } from '../data/content';
 import { useFadeIn } from '../hooks/useFadeIn';
 import { useSEO } from '../hooks/useSEO';
+import { teachingPhotos } from '../data/photos';
 import { PhotoGallery } from './PhotoGallery';
 
 const topics = [
@@ -27,7 +27,8 @@ export default function TeachingPage() {
 
   return (
     <section className="min-h-screen pt-40 pb-20 bg-warm-50" ref={ref}>
-      <div className="max-w-3xl mx-auto px-6">
+      <div className="max-w-5xl mx-auto px-6">
+        <div className="max-w-3xl">
         <p className="fade-in text-sm font-medium text-muted mb-3 tracking-wide uppercase">Teaching</p>
         <h1 className="fade-in font-heading text-4xl sm:text-5xl text-warm-900 mb-4">Teaching</h1>
         <p className="fade-in text-warm-600 text-lg leading-relaxed mb-10">
@@ -49,7 +50,7 @@ export default function TeachingPage() {
           <section className="fade-in bg-white border border-warm-200 rounded-xl p-6">
             <h2 className="font-heading text-2xl text-warm-900 mb-3">The Business Center Miami</h2>
             <p className="text-warm-700 leading-relaxed">
-              The Business Center Miami is in North Miami and affiliated with the Greater North Miami Chamber of Commerce. Cohort One of the Entrepreneur Certificate Program ran June 15 to Aug 31, 2026. It was a 12-week program on Monday mornings. I was Program Director, Curriculum Lead & Lead Instructor.
+              The Business Center Miami is in North Miami and affiliated with the Greater North Miami Chamber of Commerce. Cohort One of the Entrepreneur Certificate Program ran June 15 to Aug 31, 2026. It was a 12-week program on Monday mornings. I was Lead Instructor and Curriculum Lead, Entrepreneur Certificate Program (Cohort One), The Business Center Miami.
             </p>
             <p className="text-warm-700 leading-relaxed mt-3">
               I built the full 12-week curriculum kit: decks, facilitator guides, worksheets, and evaluations. I taught Week 10, “AI for Your Business,” on Aug 17, 2026. Participants watched AI working on real businesses in the room.
@@ -88,8 +89,15 @@ export default function TeachingPage() {
             </ul>
           </section>
         </div>
+        </div>
 
-        <PhotoGallery items={content.photos.teaching} />
+        <h2 className="font-heading text-2xl text-warm-900 mt-12">Speaking</h2>
+        <p className="mt-2 max-w-3xl text-warm-700">Stages and classrooms I've been in.</p>
+        <PhotoGallery
+          items={teachingPhotos}
+          sizes="(min-width: 1024px) 320px, (min-width: 640px) 45vw, 100vw"
+          className="mt-6 grid gap-6 sm:grid-cols-2"
+        />
 
         <p className="fade-in mt-10 text-sm text-muted">
           <Link to="/community" className="text-accent hover:underline">Community</Link>

@@ -207,7 +207,7 @@ const routes = [
   },
   {
     path: '/teaching',
-    expect: ["Joining Nova Southeastern University's H. Wayne Huizenga College of Business and Entrepreneurship as adjunct faculty in 2027 (OPS 3880 Operations Management).", 'Program Director, Curriculum Lead & Lead Instructor', '40'],
+    expect: ["Joining Nova Southeastern University's H. Wayne Huizenga College of Business and Entrepreneurship as adjunct faculty in 2027 (OPS 3880 Operations Management).", 'Lead Instructor and Curriculum Lead, Entrepreneur Certificate Program (Cohort One), The Business Center Miami', '40'],
     meta: {
       title: 'Teaching — Myron Melekson',
       description:

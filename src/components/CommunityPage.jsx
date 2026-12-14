@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
-import { content } from '../data/content';
 import { useFadeIn } from '../hooks/useFadeIn';
 import { useSEO } from '../hooks/useSEO';
+import { communityPhotos } from '../data/photos';
 import { PhotoGallery } from './PhotoGallery';
 
 export default function CommunityPage() {
@@ -15,7 +15,8 @@ export default function CommunityPage() {
 
   return (
     <section className="min-h-screen pt-40 pb-20 bg-warm-50" ref={ref}>
-      <div className="max-w-3xl mx-auto px-6">
+      <div className="max-w-5xl mx-auto px-6">
+        <div className="max-w-3xl">
         <p className="fade-in text-sm font-medium text-muted mb-3 tracking-wide uppercase">Community</p>
         <h1 className="fade-in font-heading text-4xl sm:text-5xl text-warm-900 mb-4">Community</h1>
         <p className="fade-in text-warm-600 text-lg leading-relaxed mb-10">
@@ -57,8 +58,14 @@ export default function CommunityPage() {
             </p>
           </section>
         </div>
+        </div>
 
-        <PhotoGallery items={content.photos.community} />
+        <h2 className="font-heading text-2xl text-warm-900 mt-14">Photographs</h2>
+        <PhotoGallery
+          items={communityPhotos}
+          sizes="(min-width: 1024px) 480px, (min-width: 640px) 45vw, 100vw"
+          className="mt-6 grid gap-6 sm:grid-cols-2"
+        />
 
         <p className="fade-in mt-10 text-sm text-muted">
           Civic reporting is separate: <Link to="/aventura-watch" className="text-accent hover:underline">Aventura Watch</Link>

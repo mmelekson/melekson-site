@@ -2,6 +2,8 @@ import { Link } from 'react-router-dom';
 import { useFadeIn } from '../hooks/useFadeIn';
 import { useSEO } from '../hooks/useSEO';
 import JsonLd from './JsonLd';
+import { aboutCouple, aboutDesk, careerPhotos } from '../data/photos';
+import { PhotoFigure, SitePhoto } from './SitePhoto';
 
 const faqSchema = {
   "@context": "https://schema.org",
@@ -106,18 +108,61 @@ export default function AboutPage() {
               <div className="space-y-4 text-warm-600 leading-relaxed">
                 <p>My career started in enterprise technology — channel sales and partner roles at Arrow Electronics and Zebra Technologies — where I learned how big companies actually buy, sell, and scale. I grew up in Glenview, Illinois and later spent several years in Israel: an MBA at Technion — Israel Institute of Technology and co-founding Q-IT, an automated scheduling startup that raised $150K in seed funding.</p>
                 <p>I grew up in Glenview, Illinois. I hold an MBA from Technion — Israel Institute of Technology, a BS from Purdue, and a certificate in Behavioral Economics from Yale. I have a wonderful wife, two boys, and a dog, and I care deeply about my community and keeping it safe.</p>
+                <figure className="w-40 sm:w-44">
+                  <SitePhoto
+                    id={aboutCouple.id}
+                    alt={aboutCouple.alt}
+                    sizes="176px"
+                    className="h-auto w-full rounded-2xl bg-warm-100"
+                  />
+                  <figcaption className="mt-2 text-sm text-warm-700">{aboutCouple.caption}</figcaption>
+                </figure>
                 <p>After returning to the US, I led growth and operations at companies across real estate, technology, and financial services.</p>
+                <div className="grid grid-cols-2 gap-4 sm:grid-cols-3">
+                  {careerPhotos.slice(0, 3).map((photo) => (
+                    <PhotoFigure
+                      key={photo.id}
+                      photo={photo}
+                      sizes="(min-width: 640px) 220px, 45vw"
+                      frame="aspect-[4/3]"
+                      imgClassName="object-center"
+                    />
+                  ))}
+                </div>
+                <div className="grid grid-cols-2 gap-4">
+                  {careerPhotos.slice(3).map((photo) => (
+                    <PhotoFigure
+                      key={photo.id}
+                      photo={photo}
+                      sizes="(min-width: 640px) 340px, 45vw"
+                      frame="aspect-[3/4]"
+                      imgClassName="object-[center_18%]"
+                    />
+                  ))}
+                </div>
               </div>
             </div>
 
             <div>
               <h2 className="font-heading text-2xl text-warm-900 mb-4">Credentials</h2>
-              <ul className="space-y-2 text-warm-600">
+              <div className="flex flex-col gap-6 sm:flex-row sm:items-start">
+              <ul className="space-y-2 text-warm-600 flex-1">
                 <li className="flex items-center gap-3"><span className="w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0" />MBA — Technion — Israel Institute of Technology</li>
                 <li className="flex items-center gap-3"><span className="w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0" />BS — Purdue University</li>
                 <li className="flex items-center gap-3"><span className="w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0" />Behavioral Economics Certificate — Yale School of Management</li>
-                <li className="flex items-center gap-3"><span className="w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0" />Board of Directors, Greater North Miami Chamber of Commerce</li>
+                <li className="flex items-start gap-3"><span className="mt-2 w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0" />Lead Instructor and Curriculum Lead, Entrepreneur Certificate Program (Cohort One), The Business Center Miami</li>
+                <li className="flex items-start gap-3"><span className="mt-2 w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0" />Board of Directors, Greater North Miami Chamber of Commerce</li>
               </ul>
+              <figure className="w-36 shrink-0">
+                <SitePhoto
+                  id={aboutDesk.id}
+                  alt={aboutDesk.alt}
+                  sizes="144px"
+                  className="h-auto w-full rounded-2xl bg-warm-100"
+                />
+                <figcaption className="mt-2 text-sm text-warm-700">{aboutDesk.caption}</figcaption>
+              </figure>
+              </div>
             </div>
 
             <div>

@@ -1,0 +1,502 @@
+{
+  "amc-breakfast-2026-04-two-women": {
+    "width": 2400,
+    "height": 1882,
+    "renditions": [
+      {
+        "long": 800,
+        "width": 800,
+        "height": 627
+      },
+      {
+        "long": 1600,
+        "width": 1600,
+        "height": 1255
+      },
+      {
+        "long": 2400,
+        "width": 2400,
+        "height": 1882
+      }
+    ]
+  },
+  "amc-breakfast-2026-04-group": {
+    "width": 2400,
+    "height": 1550,
+    "renditions": [
+      {
+        "long": 800,
+        "width": 800,
+        "height": 517
+      },
+      {
+        "long": 1600,
+        "width": 1600,
+        "height": 1033
+      },
+      {
+        "long": 2400,
+        "width": 2400,
+        "height": 1550
+      }
+    ]
+  },
+  "amc-breakfast-2026-04-three": {
+    "width": 2400,
+    "height": 1762,
+    "renditions": [
+      {
+        "long": 800,
+        "width": 800,
+        "height": 587
+      },
+      {
+        "long": 1600,
+        "width": 1600,
+        "height": 1175
+      },
+      {
+        "long": 2400,
+        "width": 2400,
+        "height": 1762
+      }
+    ]
+  },
+  "amc-holiday-2025-12-two-shot": {
+    "width": 2400,
+    "height": 1905,
+    "renditions": [
+      {
+        "long": 800,
+        "width": 800,
+        "height": 635
+      },
+      {
+        "long": 1600,
+        "width": 1600,
+        "height": 1270
+      },
+      {
+        "long": 2400,
+        "width": 2400,
+        "height": 1905
+      }
+    ]
+  },
+  "amc-holiday-2025-12-plaque": {
+    "width": 2400,
+    "height": 1559,
+    "renditions": [
+      {
+        "long": 800,
+        "width": 800,
+        "height": 520
+      },
+      {
+        "long": 1600,
+        "width": 1600,
+        "height": 1039
+      },
+      {
+        "long": 2400,
+        "width": 2400,
+        "height": 1559
+      }
+    ]
+  },
+  "amc-holiday-2025-12-portrait": {
+    "width": 1518,
+    "height": 2400,
+    "renditions": [
+      {
+        "long": 800,
+        "width": 506,
+        "height": 800
+      },
+      {
+        "long": 1600,
+        "width": 1012,
+        "height": 1600
+      },
+      {
+        "long": 2400,
+        "width": 1518,
+        "height": 2400
+      }
+    ]
+  },
+  "bcm-sba-2026-05-full": {
+    "width": 1637,
+    "height": 2400,
+    "renditions": [
+      {
+        "long": 800,
+        "width": 546,
+        "height": 800
+      },
+      {
+        "long": 1600,
+        "width": 1091,
+        "height": 1600
+      },
+      {
+        "long": 2400,
+        "width": 1637,
+        "height": 2400
+      }
+    ]
+  },
+  "emerge-2024-on-stage": {
+    "width": 1350,
+    "height": 2400,
+    "renditions": [
+      {
+        "long": 800,
+        "width": 450,
+        "height": 800
+      },
+      {
+        "long": 1600,
+        "width": 900,
+        "height": 1600
+      },
+      {
+        "long": 2400,
+        "width": 1350,
+        "height": 2400
+      }
+    ]
+  },
+  "emerge-2024-with-attendee": {
+    "width": 1350,
+    "height": 2400,
+    "renditions": [
+      {
+        "long": 800,
+        "width": 450,
+        "height": 800
+      },
+      {
+        "long": 1600,
+        "width": 900,
+        "height": 1600
+      },
+      {
+        "long": 2400,
+        "width": 1350,
+        "height": 2400
+      }
+    ]
+  },
+  "emerge-2024-future-ready-booth": {
+    "width": 1350,
+    "height": 2400,
+    "renditions": [
+      {
+        "long": 800,
+        "width": 450,
+        "height": 800
+      },
+      {
+        "long": 1600,
+        "width": 900,
+        "height": 1600
+      },
+      {
+        "long": 2400,
+        "width": 1350,
+        "height": 2400
+      }
+    ]
+  },
+  "emerge-2026-stage-platform": {
+    "width": 1800,
+    "height": 2400,
+    "renditions": [
+      {
+        "long": 800,
+        "width": 600,
+        "height": 800
+      },
+      {
+        "long": 1600,
+        "width": 1200,
+        "height": 1600
+      },
+      {
+        "long": 2400,
+        "width": 1800,
+        "height": 2400
+      }
+    ]
+  },
+  "yale-som-2016-podium": {
+    "width": 2400,
+    "height": 1800,
+    "renditions": [
+      {
+        "long": 800,
+        "width": 800,
+        "height": 600
+      },
+      {
+        "long": 1600,
+        "width": 1600,
+        "height": 1200
+      },
+      {
+        "long": 2400,
+        "width": 2400,
+        "height": 1800
+      }
+    ]
+  },
+  "yale-som-2016-with-guests": {
+    "width": 1800,
+    "height": 2400,
+    "renditions": [
+      {
+        "long": 800,
+        "width": 600,
+        "height": 800
+      },
+      {
+        "long": 1600,
+        "width": 1200,
+        "height": 1600
+      },
+      {
+        "long": 2400,
+        "width": 1800,
+        "height": 2400
+      }
+    ]
+  },
+  "speaking-2018-with-mic": {
+    "width": 2400,
+    "height": 1600,
+    "renditions": [
+      {
+        "long": 800,
+        "width": 800,
+        "height": 533
+      },
+      {
+        "long": 1600,
+        "width": 1600,
+        "height": 1067
+      },
+      {
+        "long": 2400,
+        "width": 2400,
+        "height": 1600
+      }
+    ]
+  },
+  "presenting-2015-slide": {
+    "width": 1600,
+    "height": 1200,
+    "renditions": [
+      {
+        "long": 800,
+        "width": 800,
+        "height": 600
+      },
+      {
+        "long": 1600,
+        "width": 1600,
+        "height": 1200
+      }
+    ]
+  },
+  "bcm-2026-08-group-photo": {
+    "width": 1800,
+    "height": 1150,
+    "renditions": [
+      {
+        "long": 800,
+        "width": 800,
+        "height": 511
+      },
+      {
+        "long": 1600,
+        "width": 1600,
+        "height": 1022
+      },
+      {
+        "long": 1800,
+        "width": 1800,
+        "height": 1150
+      }
+    ]
+  },
+  "disrupted-2026-group": {
+    "width": 2400,
+    "height": 1800,
+    "renditions": [
+      {
+        "long": 800,
+        "width": 800,
+        "height": 600
+      },
+      {
+        "long": 1600,
+        "width": 1600,
+        "height": 1200
+      },
+      {
+        "long": 2400,
+        "width": 2400,
+        "height": 1800
+      }
+    ]
+  },
+  "qit-2017-team-shirts": {
+    "width": 2400,
+    "height": 1800,
+    "renditions": [
+      {
+        "long": 800,
+        "width": 800,
+        "height": 600
+      },
+      {
+        "long": 1600,
+        "width": 1600,
+        "height": 1200
+      },
+      {
+        "long": 2400,
+        "width": 2400,
+        "height": 1800
+      }
+    ]
+  },
+  "zebra-2014-expo-booth": {
+    "width": 2400,
+    "height": 1800,
+    "renditions": [
+      {
+        "long": 800,
+        "width": 800,
+        "height": 600
+      },
+      {
+        "long": 1600,
+        "width": 1600,
+        "height": 1200
+      },
+      {
+        "long": 2400,
+        "width": 2400,
+        "height": 1800
+      }
+    ]
+  },
+  "rewalk-2016-visit": {
+    "width": 1800,
+    "height": 2400,
+    "renditions": [
+      {
+        "long": 800,
+        "width": 600,
+        "height": 800
+      },
+      {
+        "long": 1600,
+        "width": 1200,
+        "height": 1600
+      },
+      {
+        "long": 2400,
+        "width": 1800,
+        "height": 2400
+      }
+    ]
+  },
+  "ptbn-2026-09-group": {
+    "width": 2000,
+    "height": 924,
+    "renditions": [
+      {
+        "long": 800,
+        "width": 800,
+        "height": 370
+      },
+      {
+        "long": 1600,
+        "width": 1600,
+        "height": 739
+      },
+      {
+        "long": 2000,
+        "width": 2000,
+        "height": 924
+      }
+    ]
+  },
+  "radio-usa-2025-studio-mic": {
+    "width": 1440,
+    "height": 1440,
+    "renditions": [
+      {
+        "long": 800,
+        "width": 800,
+        "height": 800
+      },
+      {
+        "long": 1440,
+        "width": 1440,
+        "height": 1440
+      }
+    ]
+  },
+  "radio-usa-2025-with-cohost": {
+    "width": 1440,
+    "height": 1440,
+    "renditions": [
+      {
+        "long": 800,
+        "width": 800,
+        "height": 800
+      },
+      {
+        "long": 1440,
+        "width": 1440,
+        "height": 1440
+      }
+    ]
+  },
+  "personal-couple-fountain-2019": {
+    "width": 960,
+    "height": 960,
+    "renditions": [
+      {
+        "long": 800,
+        "width": 800,
+        "height": 800
+      },
+      {
+        "long": 960,
+        "width": 960,
+        "height": 960
+      }
+    ]
+  },
+  "headshot-2026-ceo-desk": {
+    "width": 1024,
+    "height": 1536,
+    "renditions": [
+      {
+        "long": 800,
+        "width": 533,
+        "height": 800
+      },
+      {
+        "long": 1536,
+        "width": 1024,
+        "height": 1536
+      }
+    ]
+  }
+}
