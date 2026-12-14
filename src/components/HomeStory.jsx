@@ -121,7 +121,7 @@ export default function HomeStory() {
               </li>
             ))}
           </ol>
-          <div className="mt-10 grid grid-cols-2 gap-4 sm:grid-cols-4">
+          <div className="mt-10 grid grid-cols-2 gap-4 sm:grid-cols-3">
             {careerPhotos.map((photo) => (
               <PhotoFigure
                 key={photo.id}

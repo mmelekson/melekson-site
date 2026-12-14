@@ -40,21 +40,18 @@ export const photos = {
   },
   'yale-som-2016-podium': {
     id: 'yale-som-2016-podium',
-    caption: 'Yale School of Management, March 16, 2016',
-    alt: 'Myron Melekson speaking at the Yale School of Management podium.',
-    href: '/teaching',
+    caption: 'Executive program, Yale SOM, 2016',
+    alt: 'Myron Melekson attending an executive program at Yale School of Management in 2016.',
   },
   'yale-som-2016-podium-mic': {
     id: 'yale-som-2016-podium-mic',
-    caption: 'Yale School of Management, March 16, 2016',
-    alt: 'Myron Melekson at the Yale School of Management podium with a microphone.',
-    href: '/teaching',
+    caption: 'Executive program, Yale SOM, 2016',
+    alt: 'Myron Melekson attending an executive program at Yale School of Management in 2016.',
   },
   'yale-som-2016-with-guests': {
     id: 'yale-som-2016-with-guests',
-    caption: 'Yale School of Management, March 16, 2016',
-    alt: 'Myron Melekson with two guests at a Yale School of Management event.',
-    href: '/teaching',
+    caption: 'Executive program, Yale SOM, 2016',
+    alt: 'Myron Melekson with two other participants at an executive program at Yale School of Management in 2016.',
   },
   'speaking-2018-with-mic': {
     id: 'speaking-2018-with-mic',
@@ -162,8 +159,8 @@ export const photos = {
   },
   'rewalk-2016-visit': {
     id: 'rewalk-2016-visit',
-    caption: 'ReWalk Robotics, February 25, 2016',
-    alt: 'Myron Melekson visiting ReWalk Robotics in 2016.',
+    caption: 'Visiting ReWalk, 2016',
+    alt: 'Myron Melekson visiting ReWalk in 2016.',
   },
   'radio-usa-2025-studio-mic': {
     id: 'radio-usa-2025-studio-mic',
@@ -204,20 +201,20 @@ export const careerPhotos = [
   'zebra-2014-expo-booth',
   'rewalk-2016-visit',
   'yale-som-2016-podium',
+  'yale-som-2016-podium-mic',
+  'yale-som-2016-with-guests',
   'qit-2017-team-shirts',
 ].map(pick);
 
 export const teachingPhotos = [
   'emerge-2024-on-stage-wide',
   'speaking-2018-with-mic',
-  'yale-som-2016-podium-mic',
   'presenting-2015-slide',
   'bcm-sba-2026-05-full',
   'bcm-sba-2026-05-relaxed',
   'bcm-sba-2026-05-two-men',
   'bcm-sba-2026-05-wide',
   'bcm-2026-08-group-photo',
-  'yale-som-2016-with-guests',
 ].map(pick);
 
 export const communityPhotos = [
