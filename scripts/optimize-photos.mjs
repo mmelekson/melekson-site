@@ -19,22 +19,16 @@ const cropped = [
   { id: 'amc-holiday-2025-12-plaque', file: `${originals}/05.jpg`, l: 0.01, t: 0.02, r: 0.01, b: 0.025 },
   { id: 'amc-holiday-2025-12-portrait', file: `${originals}/06.jpg`, l: 0.06, t: 0.015, r: 0.015, b: 0.01 },
   { id: 'bcm-sba-2026-05-full', file: `${originals}/07.jpg`, l: 0.09, t: 0.04, r: 0.02, b: 0.09 },
-  { id: 'bcm-sba-2026-05-relaxed', file: `${originals}/08.jpg`, l: 0.035, t: 0.03, r: 0.015, b: 0.12 },
-  { id: 'bcm-sba-2026-05-two-men', file: `${originals}/09.jpg`, l: 0, t: 0.02, r: 0.05, b: 0.13 },
-  { id: 'bcm-sba-2026-05-wide', file: `${originals}/10.jpg`, l: 0, t: 0.015, r: 0, b: 0.02 },
 ];
 
 // Web-ready files. Family, wedding, the unconfirmed classroom shot, and the
 // unidentified gala are intentionally absent.
 const ready = [
   'emerge-2024-on-stage',
-  'emerge-2024-on-stage-wide',
   'emerge-2024-with-attendee',
   'emerge-2024-future-ready-booth',
   'emerge-2026-stage-platform',
-  'emerge-2026-backdrop',
   'yale-som-2016-podium',
-  'yale-som-2016-podium-mic',
   'yale-som-2016-with-guests',
   'speaking-2018-with-mic',
   'presenting-2015-slide',

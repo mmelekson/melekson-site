@@ -146,91 +146,7 @@
       }
     ]
   },
-  "bcm-sba-2026-05-relaxed": {
-    "width": 1788,
-    "height": 2400,
-    "renditions": [
-      {
-        "long": 800,
-        "width": 596,
-        "height": 800
-      },
-      {
-        "long": 1600,
-        "width": 1192,
-        "height": 1600
-      },
-      {
-        "long": 2400,
-        "width": 1788,
-        "height": 2400
-      }
-    ]
-  },
-  "bcm-sba-2026-05-two-men": {
-    "width": 1788,
-    "height": 2400,
-    "renditions": [
-      {
-        "long": 800,
-        "width": 596,
-        "height": 800
-      },
-      {
-        "long": 1600,
-        "width": 1192,
-        "height": 1600
-      },
-      {
-        "long": 2400,
-        "width": 1788,
-        "height": 2400
-      }
-    ]
-  },
-  "bcm-sba-2026-05-wide": {
-    "width": 1658,
-    "height": 2400,
-    "renditions": [
-      {
-        "long": 800,
-        "width": 552,
-        "height": 800
-      },
-      {
-        "long": 1600,
-        "width": 1105,
-        "height": 1600
-      },
-      {
-        "long": 2400,
-        "width": 1658,
-        "height": 2400
-      }
-    ]
-  },
   "emerge-2024-on-stage": {
-    "width": 1350,
-    "height": 2400,
-    "renditions": [
-      {
-        "long": 800,
-        "width": 450,
-        "height": 800
-      },
-      {
-        "long": 1600,
-        "width": 900,
-        "height": 1600
-      },
-      {
-        "long": 2400,
-        "width": 1350,
-        "height": 2400
-      }
-    ]
-  },
-  "emerge-2024-on-stage-wide": {
     "width": 1350,
     "height": 2400,
     "renditions": [
@@ -314,27 +230,6 @@
       }
     ]
   },
-  "emerge-2026-backdrop": {
-    "width": 1800,
-    "height": 2400,
-    "renditions": [
-      {
-        "long": 800,
-        "width": 600,
-        "height": 800
-      },
-      {
-        "long": 1600,
-        "width": 1200,
-        "height": 1600
-      },
-      {
-        "long": 2400,
-        "width": 1800,
-        "height": 2400
-      }
-    ]
-  },
   "yale-som-2016-podium": {
     "width": 2400,
     "height": 1800,
@@ -353,27 +248,6 @@
         "long": 2400,
         "width": 2400,
         "height": 1800
-      }
-    ]
-  },
-  "yale-som-2016-podium-mic": {
-    "width": 1800,
-    "height": 2400,
-    "renditions": [
-      {
-        "long": 800,
-        "width": 600,
-        "height": 800
-      },
-      {
-        "long": 1600,
-        "width": 1200,
-        "height": 1600
-      },
-      {
-        "long": 2400,
-        "width": 1800,
-        "height": 2400
       }
     ]
   },

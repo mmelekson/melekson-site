@@ -30,14 +30,14 @@ export function SitePhoto({ id, alt, sizes, priority = false, className = '' }) 
   );
 }
 
-export function PhotoFigure({ photo, sizes, priority = false, className = '', imgClassName = '' }) {
+export function PhotoFigure({ photo, sizes, priority = false, className = '', imgClassName = '', frame = '' }) {
   const image = (
     <SitePhoto
       id={photo.id}
       alt={photo.alt}
       sizes={sizes}
       priority={priority}
-      className={`h-auto w-full rounded-2xl bg-warm-100 ${imgClassName}`}
+      className={`${frame ? `${frame} w-full object-cover` : 'h-auto w-full'} rounded-2xl bg-warm-100 ${imgClassName}`}
     />
   );
   return (

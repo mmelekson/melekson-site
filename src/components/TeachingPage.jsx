@@ -50,7 +50,7 @@ export default function TeachingPage() {
           <section className="fade-in bg-white border border-warm-200 rounded-xl p-6">
             <h2 className="font-heading text-2xl text-warm-900 mb-3">The Business Center Miami</h2>
             <p className="text-warm-700 leading-relaxed">
-              The Business Center Miami is in North Miami and affiliated with the Greater North Miami Chamber of Commerce. Cohort One of the Entrepreneur Certificate Program ran June 15 to Aug 31, 2026. It was a 12-week program on Monday mornings. I was Program Director, Curriculum Lead & Lead Instructor.
+              The Business Center Miami is in North Miami and affiliated with the Greater North Miami Chamber of Commerce. Cohort One of the Entrepreneur Certificate Program ran June 15 to Aug 31, 2026. It was a 12-week program on Monday mornings. I was Lead Instructor and Curriculum Lead, Entrepreneur Certificate Program (Cohort One), The Business Center Miami.
             </p>
             <p className="text-warm-700 leading-relaxed mt-3">
               I built the full 12-week curriculum kit: decks, facilitator guides, worksheets, and evaluations. I taught Week 10, “AI for Your Business,” on Aug 17, 2026. Participants watched AI working on real businesses in the room.

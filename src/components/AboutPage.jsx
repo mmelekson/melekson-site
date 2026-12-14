@@ -2,8 +2,8 @@ import { Link } from 'react-router-dom';
 import { useFadeIn } from '../hooks/useFadeIn';
 import { useSEO } from '../hooks/useSEO';
 import JsonLd from './JsonLd';
-import { aboutCouple, aboutDesk } from '../data/photos';
-import { SitePhoto } from './SitePhoto';
+import { aboutCouple, aboutDesk, careerPhotos } from '../data/photos';
+import { PhotoFigure, SitePhoto } from './SitePhoto';
 
 const faqSchema = {
   "@context": "https://schema.org",
@@ -118,6 +118,28 @@ export default function AboutPage() {
                   <figcaption className="mt-2 text-sm text-warm-700">{aboutCouple.caption}</figcaption>
                 </figure>
                 <p>After returning to the US, I led growth and operations at companies across real estate, technology, and financial services.</p>
+                <div className="grid grid-cols-2 gap-4 sm:grid-cols-3">
+                  {careerPhotos.slice(0, 3).map((photo) => (
+                    <PhotoFigure
+                      key={photo.id}
+                      photo={photo}
+                      sizes="(min-width: 640px) 220px, 45vw"
+                      frame="aspect-[4/3]"
+                      imgClassName="object-center"
+                    />
+                  ))}
+                </div>
+                <div className="grid grid-cols-2 gap-4">
+                  {careerPhotos.slice(3).map((photo) => (
+                    <PhotoFigure
+                      key={photo.id}
+                      photo={photo}
+                      sizes="(min-width: 640px) 340px, 45vw"
+                      frame="aspect-[3/4]"
+                      imgClassName="object-[center_18%]"
+                    />
+                  ))}
+                </div>
               </div>
             </div>
 
@@ -128,7 +150,8 @@ export default function AboutPage() {
                 <li className="flex items-center gap-3"><span className="w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0" />MBA — Technion — Israel Institute of Technology</li>
                 <li className="flex items-center gap-3"><span className="w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0" />BS — Purdue University</li>
                 <li className="flex items-center gap-3"><span className="w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0" />Behavioral Economics Certificate — Yale School of Management</li>
-                <li className="flex items-center gap-3"><span className="w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0" />Board of Directors, Greater North Miami Chamber of Commerce</li>
+                <li className="flex items-start gap-3"><span className="mt-2 w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0" />Lead Instructor and Curriculum Lead, Entrepreneur Certificate Program (Cohort One), The Business Center Miami</li>
+                <li className="flex items-start gap-3"><span className="mt-2 w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0" />Board of Directors, Greater North Miami Chamber of Commerce</li>
               </ul>
               <figure className="w-36 shrink-0">
                 <SitePhoto

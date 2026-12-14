@@ -6,13 +6,6 @@ export const photos = {
     id: 'emerge-2024-on-stage',
     caption: 'eMerge Americas, April 18, 2024',
     alt: 'Myron Melekson standing on the eMerge Americas stage in 2024.',
-    href: '/teaching',
-  },
-  'emerge-2024-on-stage-wide': {
-    id: 'emerge-2024-on-stage-wide',
-    caption: 'eMerge Americas, April 18, 2024',
-    alt: 'Myron Melekson on the eMerge Americas stage, a wider view.',
-    href: '/teaching',
   },
   'emerge-2024-with-attendee': {
     id: 'emerge-2024-with-attendee',
@@ -32,19 +25,8 @@ export const photos = {
     alt: 'Myron Melekson on the eMerge Americas stage platform in 2026.',
     href: '/community',
   },
-  'emerge-2026-backdrop': {
-    id: 'emerge-2026-backdrop',
-    caption: 'eMerge Americas, April 23, 2026',
-    alt: 'Myron Melekson in front of the eMerge Americas backdrop in 2026.',
-    href: '/community',
-  },
   'yale-som-2016-podium': {
     id: 'yale-som-2016-podium',
-    caption: 'Executive program, Yale SOM, 2016',
-    alt: 'Myron Melekson attending an executive program at Yale School of Management in 2016.',
-  },
-  'yale-som-2016-podium-mic': {
-    id: 'yale-som-2016-podium-mic',
     caption: 'Executive program, Yale SOM, 2016',
     alt: 'Myron Melekson attending an executive program at Yale School of Management in 2016.',
   },
@@ -72,27 +54,9 @@ export const photos = {
     alt: 'Myron Melekson in front of the Business Center Miami and U.S. Small Business Administration backdrop in May 2026.',
     href: '/teaching',
   },
-  'bcm-sba-2026-05-relaxed': {
-    id: 'bcm-sba-2026-05-relaxed',
-    caption: 'Business Center Miami, May 2026',
-    alt: 'Myron Melekson standing in front of the Business Center Miami backdrop in May 2026.',
-    href: '/teaching',
-  },
-  'bcm-sba-2026-05-two-men': {
-    id: 'bcm-sba-2026-05-two-men',
-    caption: 'Business Center Miami, May 2026',
-    alt: 'Myron Melekson with a man in front of the Business Center Miami and SBA backdrop in May 2026.',
-    href: '/teaching',
-  },
-  'bcm-sba-2026-05-wide': {
-    id: 'bcm-sba-2026-05-wide',
-    caption: 'Business Center Miami, May 2026',
-    alt: 'Myron Melekson at a table in front of the Business Center Miami and SBA backdrop in May 2026.',
-    href: '/teaching',
-  },
   'bcm-2026-08-group-photo': {
     id: 'bcm-2026-08-group-photo',
-    caption: 'Business Center Miami, August 17, 2026',
+    caption: 'Business Center Miami, August 2026',
     alt: 'Group photo of a Business Center Miami program, with Myron Melekson in the back row.',
     href: '/teaching',
   },
@@ -104,7 +68,7 @@ export const photos = {
   },
   'amc-breakfast-2026-04-group': {
     id: 'amc-breakfast-2026-04-group',
-    caption: 'Aventura Marketing Council breakfast, April 24, 2026',
+    caption: 'AMC breakfast, April 2026',
     alt: 'Myron Melekson, at right, with three people at an Aventura Marketing Council breakfast on April 24, 2026.',
     href: '/community',
   },
@@ -123,7 +87,7 @@ export const photos = {
   },
   'amc-holiday-2025-12-plaque': {
     id: 'amc-holiday-2025-12-plaque',
-    caption: 'AMC & AC Hotel Holiday Party, December 11, 2025',
+    caption: 'AMC holiday party, 2025',
     alt: 'Myron Melekson holding a plaque in a group at the AMC and AC Hotel Holiday Party on December 11, 2025.',
     credit: GOLDSTEIN,
     href: '/community',
@@ -189,42 +153,33 @@ export const photos = {
 const pick = (id) => photos[id];
 
 export const homeMoments = [
-  'emerge-2026-stage-platform',
-  'bcm-sba-2026-05-full',
-  'emerge-2024-with-attendee',
-  'amc-breakfast-2026-04-two-women',
-  'amc-holiday-2025-12-two-shot',
-  'emerge-2026-backdrop',
+  'bcm-2026-08-group-photo',
+  'amc-holiday-2025-12-plaque',
+  'amc-breakfast-2026-04-group',
 ].map(pick);
 
 export const careerPhotos = [
   'zebra-2014-expo-booth',
-  'rewalk-2016-visit',
   'yale-som-2016-podium',
-  'yale-som-2016-podium-mic',
-  'yale-som-2016-with-guests',
   'qit-2017-team-shirts',
+  'rewalk-2016-visit',
+  'yale-som-2016-with-guests',
 ].map(pick);
 
 export const teachingPhotos = [
-  'emerge-2024-on-stage-wide',
   'speaking-2018-with-mic',
   'presenting-2015-slide',
   'bcm-sba-2026-05-full',
-  'bcm-sba-2026-05-relaxed',
-  'bcm-sba-2026-05-two-men',
-  'bcm-sba-2026-05-wide',
-  'bcm-2026-08-group-photo',
 ].map(pick);
 
 export const communityPhotos = [
-  'amc-holiday-2025-12-portrait',
   'amc-holiday-2025-12-two-shot',
+  'amc-holiday-2025-12-portrait',
   'amc-breakfast-2026-04-two-women',
-  'amc-holiday-2025-12-plaque',
-  'amc-breakfast-2026-04-group',
   'amc-breakfast-2026-04-three',
+  'emerge-2024-with-attendee',
   'emerge-2024-future-ready-booth',
+  'emerge-2026-stage-platform',
   'disrupted-2026-group',
   'ptbn-2026-09-group',
 ].map(pick);

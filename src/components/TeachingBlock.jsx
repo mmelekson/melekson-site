@@ -14,7 +14,7 @@ export default function TeachingBlock() {
             Joining Nova Southeastern University's H. Wayne Huizenga College of Business and Entrepreneurship as adjunct faculty in 2027 (OPS 3880 Operations Management).
           </p>
           <p>
-            Cohort One of the Entrepreneur Certificate Program at The Business Center Miami ran June 15 to Aug 31, 2026. I was Program Director, Curriculum Lead & Lead Instructor. Cohort Two is being planned.
+            Cohort One of the Entrepreneur Certificate Program at The Business Center Miami ran June 15 to Aug 31, 2026. I was Lead Instructor and Curriculum Lead, Entrepreneur Certificate Program (Cohort One), The Business Center Miami. Cohort Two is being planned.
           </p>
         </div>
         <p className="fade-in mt-6">
