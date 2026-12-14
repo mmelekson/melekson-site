@@ -118,7 +118,7 @@ function writeRoute(path, html) {
 const routes = [
   {
     path: '/',
-    expect: ['What I work on', 'Founder & CEO of Mpower (founded 2022)', 'Board of Directors, Greater North Miami Chamber of Commerce', '40', '24', 'Healthcare AI'],
+    expect: ['I build the AI I teach.', 'Founder & CEO since 2022', 'Lead Instructor and Curriculum Lead', 'Board of Directors, Greater North Miami Chamber of Commerce', 'Arrow Electronics', 'Book me to speak.'],
     meta: {
       title: 'Myron Melekson — Aventura community builder and civic reporter',
       description: DEFAULT_DESCRIPTION,

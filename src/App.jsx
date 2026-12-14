@@ -5,6 +5,7 @@ import Nav from './components/Nav';
 import Hero from './components/Hero';
 import HomeStory from './components/HomeStory';
 import Book from './components/Book';
+import { SpeakCta } from './components/HomeStory';
 import Footer from './components/Footer';
 
 // Code-split non-homepage routes so the initial bundle stays lean.
@@ -30,6 +31,7 @@ function HomePage() {
       <Hero />
       <HomeStory />
       <Book />
+      <SpeakCta />
     </>
   );
 }

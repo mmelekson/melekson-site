@@ -37,7 +37,7 @@ export default function WritingPage() {
             <Link
               key={post.slug}
               to={`/writing/${post.slug}`}
-              className="fade-in group block bg-white rounded-xl p-6 border border-warm-200 hover:border-accent/40 hover:shadow-sm transition-all"
+              className="fade-in group panel block"
             >
               <div className="flex items-center gap-3 mb-3">
                 <span className="text-sm text-muted">{post.date}</span>

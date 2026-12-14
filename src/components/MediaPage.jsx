@@ -78,7 +78,7 @@ export default function MediaPage() {
 
         <div className="grid md:grid-cols-2 gap-6">
           {media.items.map((item, i) => (
-            <div key={i} className="fade-in bg-white rounded-xl border border-warm-200 overflow-hidden hover:border-warm-300 transition-colors">
+            <div key={i} className="fade-in panel overflow-hidden">
               {/* Vimeo embed */}
               {item.type === 'video' && item.vimeoId && (
                 <div className="aspect-video bg-warm-100">

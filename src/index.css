@@ -7,9 +7,15 @@ html {
 }
 
 body {
-  font-family: 'DM Sans', system-ui, sans-serif;
-  background-color: #faf8f5;
-  color: #1e1a16;
+  font-family: 'Space Grotesk', system-ui, sans-serif;
+  background-color: #101412;
+  color: #f8f4ee;
+  background-image: radial-gradient(ellipse 80% 50% at 100% -10%, rgba(240, 194, 122, 0.14), transparent 50%);
+  background-attachment: fixed;
+}
+
+h1, h2, .font-heading {
+  letter-spacing: -0.035em;
 }
 
 /* Readable in the prerendered HTML, before any script runs. */
@@ -18,19 +24,61 @@ body {
   transform: none;
 }
 
+@media (prefers-reduced-motion: no-preference) {
+  html.js .fade-in {
+    opacity: 0;
+    transform: translateY(14px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+  }
+
+  html.js .fade-in.visible {
+    opacity: 1;
+    transform: none;
+  }
+}
+
 .fade-in.visible {
   opacity: 1;
   transform: translateY(0);
 }
 
 a:focus-visible,
-button:focus-visible {
-  outline: 2px solid #1a3a2a;
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid #f0c27a;
   outline-offset: 3px;
 }
 
 main section.min-h-screen {
   padding-top: 6.5rem;
+}
+
+.panel {
+  background: #1a211d;
+  border: 1px solid #2c3631;
+  border-radius: 1.25rem;
+  padding: 1.5rem;
+  box-shadow: none;
+  transition: border-color 0.25s ease, transform 0.25s ease;
+}
+
+a.panel:hover,
+.group.panel:hover {
+  border-color: #f0c27a;
+}
+
+.figures {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.figures > div {
+  border-radius: 1rem;
+  background: #101412;
+  padding: 1rem;
 }
 
 .no-scrollbar::-webkit-scrollbar { display: none; }

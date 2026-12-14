@@ -43,8 +43,8 @@ export default function WhoRepresentsPage() {
           Aventura residents are represented at city hall and in the Florida Legislature. This page names the offices and links to the official pages. It does not score, rank, or characterize anyone.
         </p>
 
-        <div className="space-y-8">
-          <section className="fade-in bg-white border border-warm-200 rounded-xl p-6">
+        <div className="grid gap-4 md:grid-cols-2">
+          <section className="fade-in panel">
             <h2 className="font-heading text-2xl text-warm-900 mb-3">Florida House</h2>
             <p className="text-warm-700 leading-relaxed">
               State House District 106 is held by Rep. Lucia Báez-Geller (D), elected November 3, 2026.
@@ -54,7 +54,7 @@ export default function WhoRepresentsPage() {
             </p>
           </section>
 
-          <section className="fade-in bg-white border border-warm-200 rounded-xl p-6">
+          <section className="fade-in panel">
             <h2 className="font-heading text-2xl text-warm-900 mb-3">Florida Senate</h2>
             <p className="text-warm-700 leading-relaxed">
               State Senate District 37 is held by Sen. Jason W. B. Pizzo (NPA). The Florida Senate lists his party as no party affiliation.
@@ -64,7 +64,7 @@ export default function WhoRepresentsPage() {
             </p>
           </section>
 
-          <section className="fade-in bg-white border border-warm-200 rounded-xl p-6">
+          <section className="fade-in panel">
             <h2 className="font-heading text-2xl text-warm-900 mb-3">City of Aventura</h2>
             <p className="text-warm-700 leading-relaxed mb-4">
               Aventura is led by Mayor Howard S. Weinberg, Esq., and Commissioners Blachman, Orlinsky, Ain, Kruss, Friedland, and Bloom. The city’s commission page gives these full names and seats:

@@ -26,15 +26,15 @@ export default function Book() {
   }, [paused, next]);
 
   return (
-    <section id="book" className="py-20 bg-warm-900" ref={ref}>
-      <div className="max-w-3xl mx-auto px-6 text-center">
-        <span className="fade-in text-xs font-medium uppercase tracking-wider text-warm-400 mb-3 block">
+    <section id="book" className="bg-warm-100 py-20" ref={ref}>
+      <div className="mx-auto max-w-6xl px-6">
+        <span className="fade-in mb-3 block text-xs font-medium uppercase tracking-[0.18em] text-accent">
           {book.status}
         </span>
-        <h2 className="fade-in font-heading text-3xl sm:text-4xl text-warm-50 mb-2">
+        <h2 className="fade-in font-heading text-4xl font-medium text-warm-900 sm:text-6xl">
           Keep Building
         </h2>
-        <p className="fade-in text-warm-400 text-sm mb-16">From the book in progress</p>
+        <p className="fade-in mb-12 mt-3 text-sm text-muted">From the book in progress</p>
 
         <div
           className="fade-in"
@@ -42,12 +42,12 @@ export default function Book() {
           onMouseLeave={() => setPaused(false)}
         >
           <div className="min-h-[220px] flex items-center justify-center mb-10 px-4 sm:px-8">
-            <p className="font-heading text-xl sm:text-2xl text-warm-100 leading-relaxed">
+            <p className="max-w-4xl text-left font-heading text-2xl font-medium leading-snug text-warm-800 sm:text-3xl">
               &ldquo;{quotes[current]}&rdquo;
             </p>
           </div>
 
-          <div className="flex items-center justify-center gap-6 mb-10">
+          <div className="mb-10 flex items-center gap-6">
             <button
               onClick={prev}
               className="text-warm-400 hover:text-warm-100 transition-colors p-2 text-xl"
@@ -75,8 +75,8 @@ export default function Book() {
           </div>
         </div>
 
-        <div className="fade-in border-t border-warm-700 pt-10">
-          <p className="text-warm-300 leading-relaxed mb-8">{book.teaser}</p>
+        <div className="fade-in border-t border-warm-200 pt-10">
+          <p className="mb-8 max-w-2xl leading-relaxed text-warm-700">{book.teaser}</p>
 
           {submitted ? (
             <p className="text-warm-100 font-medium">You're on the list. I'll be in touch.</p>
@@ -91,7 +91,7 @@ export default function Book() {
                 await fetch('https://formspree.io/f/xdayozlz', { method: 'POST', body: data, headers: { Accept: 'application/json' } });
                 setSubmitted(true);
               }}
-              className="flex flex-col sm:flex-row gap-3 max-w-md mx-auto"
+              className="flex max-w-xl flex-col gap-3 sm:flex-row"
             >
               <input type="hidden" name="source" value="book-section" />
               <input
@@ -99,12 +99,12 @@ export default function Book() {
                 name="email"
                 placeholder="Your email"
                 required
-                className="flex-1 px-4 py-2.5 rounded-lg border border-warm-600 bg-warm-800 text-warm-100 text-sm focus:outline-none focus:border-warm-400 placeholder:text-warm-300"
+                className="flex-1 rounded-full border border-warm-200 bg-warm-50 px-4 py-2.5 text-sm text-warm-900 placeholder:text-muted focus:border-accent focus:outline-none"
               />
               <select
                 name="interest"
                 required
-                className="px-4 py-2.5 rounded-lg border border-warm-600 bg-warm-800 text-warm-100 text-sm focus:outline-none focus:border-warm-400"
+                className="rounded-full border border-warm-200 bg-warm-50 px-4 py-2.5 text-sm text-warm-900 focus:border-accent focus:outline-none"
               >
                 <option value="">I want to…</option>
                 <option value="pre-order">Pre-order the book</option>
@@ -113,7 +113,7 @@ export default function Book() {
               </select>
               <button
                 type="submit"
-                className="px-5 py-2.5 bg-warm-50 text-warm-900 rounded-lg text-sm font-medium hover:bg-warm-100 transition-colors whitespace-nowrap"
+                className="whitespace-nowrap rounded-full bg-accent px-5 py-2.5 text-sm font-medium text-warm-50 transition-colors hover:bg-accent-light"
               >
                 Count me in
               </button>

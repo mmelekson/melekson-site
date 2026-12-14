@@ -28,7 +28,7 @@ export default function AventuraWatchPage() {
           A brief within 72 hours of each Aventura City Commission meeting. It sticks to the record of that meeting.
         </p>
 
-        <div className="fade-in bg-white border border-warm-200 rounded-xl p-6 mb-8">
+        <div className="fade-in panel mb-8">
           <h2 className="font-heading text-2xl text-warm-900 mb-4">What each brief covers</h2>
           <ul className="space-y-2 text-warm-700">
             {covered.map((item) => (

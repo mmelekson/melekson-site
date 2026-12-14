@@ -5,7 +5,7 @@ import { useSEO } from '../hooks/useSEO';
 
 function ReviewCard({ item }) {
   return (
-    <div className="flex flex-col bg-white border border-warm-200 rounded-xl p-6 hover:border-warm-300 transition-colors h-full">
+    <div className="panel flex h-full flex-col">
       <div className="text-accent text-3xl font-serif leading-none mb-3 select-none">&ldquo;</div>
       <p className="text-warm-700 leading-relaxed text-sm flex-1 mb-6 break-words hyphens-auto">
         {item.quote}

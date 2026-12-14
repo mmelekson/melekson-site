@@ -4,7 +4,7 @@ import { Routes, Route } from 'react-router-dom';
 import { Writable } from 'node:stream';
 import Nav from './components/Nav';
 import Hero from './components/Hero';
-import HomeStory from './components/HomeStory';
+import HomeStory, { SpeakCta } from './components/HomeStory';
 import Book from './components/Book';
 import Footer from './components/Footer';
 import AboutPage from './components/AboutPage';
@@ -29,6 +29,7 @@ function HomePage() {
       <Hero />
       <HomeStory />
       <Book />
+      <SpeakCta />
     </>
   );
 }
