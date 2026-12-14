@@ -7,26 +7,26 @@ export default {
   theme: {
     extend: {
       colors: {
-        accent: '#1a3a2a',
-        'accent-light': '#2d5a3f',
-        // Secondary text. 5.25:1 on warm-100, the lightest surface that fails the old grays.
-        muted: '#6f6154',
+        accent: '#7c2f24',
+        'accent-light': '#9a4334',
+        // Secondary text. Dark enough for AA on the paper background.
+        muted: '#4a4038',
         warm: {
-          50: '#faf8f5',
-          100: '#f3f0ea',
-          200: '#e8e2d8',
-          300: '#d4cbbe',
-          400: '#b8a99a',
-          500: '#9c8b7a',
-          600: '#7a6b5d',
-          700: '#5c5044',
-          800: '#3d352d',
-          900: '#1e1a16',
+          50: '#f4efe6',
+          100: '#e8e0d2',
+          200: '#d8ccb8',
+          300: '#c4b49a',
+          400: '#a08b74',
+          500: '#7d6a58',
+          600: '#5c5046',
+          700: '#3c342e',
+          800: '#241f1b',
+          900: '#14110e',
         }
       },
       fontFamily: {
-        heading: ['"DM Serif Display"', 'Georgia', 'serif'],
-        body: ['"DM Sans"', 'system-ui', 'sans-serif'],
+        heading: ['"Instrument Serif"', 'Georgia', 'serif'],
+        body: ['"Source Sans 3"', 'system-ui', 'sans-serif'],
       },
     },
   },

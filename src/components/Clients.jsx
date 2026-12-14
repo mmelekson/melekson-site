@@ -19,7 +19,7 @@ export default function Clients() {
           {clients.items.map((client) => (
             <div
               key={client.name}
-              className="fade-in bg-white rounded-xl p-6 border border-warm-200 hover:border-warm-300 transition-colors"
+              className="fade-in panel"
             >
               <div className="w-12 h-12 rounded-lg bg-warm-50 flex items-center justify-center mb-4 overflow-hidden">
                 {client.logo ? (

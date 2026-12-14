@@ -24,7 +24,7 @@ export default function CommunityPage() {
         </p>
 
         <div className="space-y-6">
-          <section className="fade-in bg-white border border-warm-200 rounded-xl p-6">
+          <section className="fade-in panel">
             <h2 className="font-heading text-2xl text-warm-900 mb-2">Greater North Miami Chamber of Commerce</h2>
             <p className="text-warm-700 leading-relaxed">Board of Directors, Greater North Miami Chamber of Commerce.</p>
             <p className="mt-3 text-sm">
@@ -32,25 +32,25 @@ export default function CommunityPage() {
             </p>
           </section>
 
-          <section className="fade-in bg-white border border-warm-200 rounded-xl p-6">
+          <section className="fade-in panel">
             <h2 className="font-heading text-2xl text-warm-900 mb-2">Aventura Marketing Council / Chamber of Commerce</h2>
             <p className="text-warm-700 leading-relaxed">Member.</p>
           </section>
 
           {/* TODO(myron): "Champion" is not a confirmed formal title. Confirm the role at the Aventura Tech Council. */}
-          <section className="fade-in bg-white border border-warm-200 rounded-xl p-6">
+          <section className="fade-in panel">
             <h2 className="font-heading text-2xl text-warm-900 mb-2">Aventura Tech Council</h2>
             <p className="text-warm-700 leading-relaxed">Champion.</p>
           </section>
 
-          <section className="fade-in bg-white border border-warm-200 rounded-xl p-6">
+          <section className="fade-in panel">
             <h2 className="font-heading text-2xl text-warm-900 mb-2">Hack Aventura</h2>
             <p className="text-warm-700 leading-relaxed">
               Hack Aventura (June 2026) was a Don Soffer Aventura High School hackathon hosted at Picadillo in North Miami.
             </p>
           </section>
 
-          <section className="fade-in bg-white border border-warm-200 rounded-xl p-6">
+          <section className="fade-in panel">
             <h2 className="font-heading text-2xl text-warm-900 mb-2">Russian-Speaking American Chamber of South Florida</h2>
             <p className="text-warm-700 leading-relaxed">Member.</p>
             <p className="mt-3 text-sm">

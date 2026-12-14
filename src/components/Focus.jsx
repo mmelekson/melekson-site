@@ -39,13 +39,13 @@ export default function Focus() {
             <Link
               key={area.href}
               to={area.href}
-              className="fade-in block bg-warm-50 border border-warm-200 rounded-xl p-5 hover:border-accent transition-colors"
+              className="fade-in panel block"
             >
               <h3 className="font-heading text-xl text-warm-900 mb-2">{area.title}</h3>
               <p className="text-warm-600 text-sm leading-relaxed">{area.text}</p>
             </Link>
           ))}
-          <div className="fade-in bg-warm-50 border border-warm-200 rounded-xl p-5">
+          <div className="fade-in panel">
             <h3 className="font-heading text-xl text-warm-900 mb-2">Writing / Books</h3>
             <p className="text-warm-600 text-sm leading-relaxed mb-3">
               Essays on AI, the economy, and building, and the book in progress.
@@ -55,7 +55,7 @@ export default function Focus() {
               <Link to="/#book" className="text-sm font-medium text-accent hover:underline">The book</Link>
             </div>
           </div>
-          <div className="fade-in bg-warm-50 border border-warm-200 rounded-xl p-5">
+          <div className="fade-in panel">
             <h3 className="font-heading text-xl text-warm-900 mb-2">Civic</h3>
             <p className="text-warm-600 text-sm leading-relaxed mb-3">
               A brief after each Aventura City Commission meeting, and a list of who represents the city.

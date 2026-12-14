@@ -156,7 +156,7 @@ export default function Post() {
               {prev && (
                 <Link
                   to={`/writing/${prev.slug}`}
-                  className="group flex flex-col gap-1 p-4 rounded-xl border border-warm-200 hover:border-accent/40 transition-colors"
+                  className="panel group flex flex-col gap-1"
                 >
                   <span className="text-xs text-muted uppercase tracking-wide">&larr; Previous</span>
                   <span className="font-heading text-warm-900 text-sm group-hover:text-accent transition-colors leading-snug">
@@ -167,7 +167,7 @@ export default function Post() {
               {next && (
                 <Link
                   to={`/writing/${next.slug}`}
-                  className={`group flex flex-col gap-1 p-4 rounded-xl border border-warm-200 hover:border-accent/40 transition-colors ${!prev ? 'sm:col-start-2' : ''}`}
+                  className={`panel group flex flex-col gap-1 ${!prev ? 'sm:col-start-2' : ''}`}
                 >
                   <span className="text-xs text-muted uppercase tracking-wide text-right">Next &rarr;</span>
                   <span className="font-heading text-warm-900 text-sm group-hover:text-accent transition-colors leading-snug text-right">

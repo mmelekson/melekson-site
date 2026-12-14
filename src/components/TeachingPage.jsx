@@ -37,7 +37,7 @@ export default function TeachingPage() {
 
         <div className="space-y-8">
           {/* TODO(myron): Finalize the NSU adjunct appointment, including JSON-LD, once hiring completes. */}
-          <section className="fade-in bg-white border border-warm-200 rounded-xl p-6">
+          <section className="fade-in panel">
             <h2 className="font-heading text-2xl text-warm-900 mb-3">Nova Southeastern University</h2>
             <p className="text-warm-700 leading-relaxed">
               Joining Nova Southeastern University's H. Wayne Huizenga College of Business and Entrepreneurship as adjunct faculty in 2027 (OPS 3880 Operations Management).
@@ -47,7 +47,7 @@ export default function TeachingPage() {
             </p>
           </section>
 
-          <section className="fade-in bg-white border border-warm-200 rounded-xl p-6">
+          <section className="fade-in panel">
             <h2 className="font-heading text-2xl text-warm-900 mb-3">The Business Center Miami</h2>
             <p className="text-warm-700 leading-relaxed">
               The Business Center Miami is in North Miami and affiliated with the Greater North Miami Chamber of Commerce. Cohort One of the Entrepreneur Certificate Program ran June 15 to Aug 31, 2026. It was a 12-week program on Monday mornings. I was Lead Instructor and Curriculum Lead, Entrepreneur Certificate Program (Cohort One), The Business Center Miami.
@@ -55,18 +55,18 @@ export default function TeachingPage() {
             <p className="text-warm-700 leading-relaxed mt-3">
               I built the full 12-week curriculum kit: decks, facilitator guides, worksheets, and evaluations. I taught Week 10, “AI for Your Business,” on Aug 17, 2026. Participants watched AI working on real businesses in the room.
             </p>
-            <div className="mt-6 grid grid-cols-3 gap-3">
-              <div className="rounded-xl bg-warm-50 p-4">
-                <p className="font-heading text-3xl text-accent">40</p>
-                <p className="mt-1 text-xs text-muted">Attended at least one session</p>
+            <div className="figures">
+              <div>
+                <p className="font-heading text-4xl text-warm-900">40</p>
+                <p className="mt-1 text-sm text-muted">Attended at least one session</p>
               </div>
-              <div className="rounded-xl bg-warm-50 p-4">
-                <p className="font-heading text-3xl text-accent">24</p>
-                <p className="mt-1 text-xs text-muted">Earned certificates</p>
+              <div>
+                <p className="font-heading text-4xl text-warm-900">24</p>
+                <p className="mt-1 text-sm text-muted">Earned certificates</p>
               </div>
-              <div className="rounded-xl bg-warm-50 p-4">
-                <p className="font-heading text-2xl text-accent">Aug 31</p>
-                <p className="mt-1 text-xs text-muted">Pitch & Launch Day, 2026</p>
+              <div>
+                <p className="font-heading text-4xl text-warm-900">Aug 31</p>
+                <p className="mt-1 text-sm text-muted">Pitch & Launch Day, 2026</p>
               </div>
             </div>
             <p className="text-warm-700 leading-relaxed mt-4">

@@ -7,9 +7,9 @@ html {
 }
 
 body {
-  font-family: 'DM Sans', system-ui, sans-serif;
-  background-color: #faf8f5;
-  color: #1e1a16;
+  font-family: 'Source Sans 3', system-ui, sans-serif;
+  background-color: #f4efe6;
+  color: #14110e;
 }
 
 /* Readable in the prerendered HTML, before any script runs. */
@@ -18,19 +18,58 @@ body {
   transform: none;
 }
 
+@media (prefers-reduced-motion: no-preference) {
+  html.js .fade-in {
+    opacity: 0;
+    transform: translateY(16px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+
+  html.js .fade-in.visible {
+    opacity: 1;
+    transform: none;
+  }
+}
+
 .fade-in.visible {
   opacity: 1;
   transform: translateY(0);
 }
 
 a:focus-visible,
-button:focus-visible {
-  outline: 2px solid #1a3a2a;
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid #7c2f24;
   outline-offset: 3px;
 }
 
 main section.min-h-screen {
   padding-top: 6.5rem;
+}
+
+.panel {
+  background: transparent;
+  border: 0;
+  border-top: 1px solid #d8ccb8;
+  border-radius: 0;
+  padding: 1.75rem 0 0.25rem;
+  box-shadow: none;
+  transition: border-color 0.25s ease;
+}
+
+a.panel:hover,
+.group.panel:hover {
+  border-top-color: #7c2f24;
+}
+
+.figures {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.75rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid #d8ccb8;
 }
 
 .no-scrollbar::-webkit-scrollbar { display: none; }

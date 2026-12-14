@@ -101,7 +101,7 @@ export default function MethodologyPage() {
             <p className="mb-4">
               When a published fact is wrong, the correction is listed here with the date, the page, what was wrong, and what it was changed to. The original page is updated and points back to this log.
             </p>
-            <div className="overflow-x-auto border border-warm-200 rounded-xl bg-white">
+            <div className="panel overflow-x-auto">
               <table className="w-full text-sm text-left">
                 <caption className="sr-only">Corrections log</caption>
                 <thead className="text-muted border-b border-warm-200">

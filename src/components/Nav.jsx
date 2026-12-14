@@ -19,7 +19,7 @@ const items = [
 ];
 
 const linkClass = (active) =>
-  `text-sm font-medium transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent ${
+  `text-[0.8rem] uppercase tracking-[0.14em] transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent ${
     active ? 'text-accent' : 'text-warm-700 hover:text-accent'
   }`;
 
@@ -50,11 +50,11 @@ export default function Nav() {
   const isActive = (href) => (href === '/writing' ? pathname.startsWith('/writing') : pathname === href);
 
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 border-b border-warm-200 bg-warm-50/95 backdrop-blur-sm">
-      <div className="mx-auto flex max-w-5xl items-center justify-between gap-4 px-6 py-3">
+    <nav className="fixed top-0 left-0 right-0 z-50 border-b border-warm-200/80 bg-warm-50/90 backdrop-blur-md">
+      <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-6 py-3">
         <a href="/" onClick={(event) => go(event, '/')} className="flex items-center gap-3 shrink-0">
-          <img src="/favicon.svg" alt="" className="h-7 w-7 rounded-md object-contain" />
-          <span className="font-heading text-xl text-warm-900">Myron Melekson</span>
+          <img src="/favicon.svg" alt="" className="h-6 w-6 object-contain" />
+          <span className="font-heading text-2xl leading-none text-warm-900">Myron Melekson</span>
         </a>
 
         <div className="hidden items-center gap-6 lg:flex">
@@ -78,7 +78,7 @@ export default function Nav() {
                 </button>
                 {civicOpen && (
                   <div className="absolute right-0 top-full z-10 pt-2">
-                    <div role="menu" className="min-w-64 rounded-xl border border-warm-200 bg-white py-2 shadow-sm">
+                    <div role="menu" className="min-w-64 border border-warm-200 bg-warm-50 py-2 shadow-sm">
                       {item.children.map((child) => (
                         <a
                           key={child.href}

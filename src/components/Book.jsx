@@ -26,28 +26,28 @@ export default function Book() {
   }, [paused, next]);
 
   return (
-    <section id="book" className="py-20 bg-warm-900" ref={ref}>
-      <div className="max-w-3xl mx-auto px-6 text-center">
-        <span className="fade-in text-xs font-medium uppercase tracking-wider text-warm-400 mb-3 block">
+    <section id="book" className="bg-warm-900 py-24" ref={ref}>
+      <div className="mx-auto max-w-6xl px-6">
+        <span className="fade-in mb-3 block text-xs font-medium uppercase tracking-[0.22em] text-warm-400">
           {book.status}
         </span>
-        <h2 className="fade-in font-heading text-3xl sm:text-4xl text-warm-50 mb-2">
+        <h2 className="fade-in font-heading text-5xl text-warm-50 sm:text-6xl">
           Keep Building
         </h2>
-        <p className="fade-in text-warm-400 text-sm mb-16">From the book in progress</p>
+        <p className="fade-in mt-3 text-sm text-warm-400">From the book in progress</p>
 
         <div
           className="fade-in"
           onMouseEnter={() => setPaused(true)}
           onMouseLeave={() => setPaused(false)}
         >
-          <div className="min-h-[220px] flex items-center justify-center mb-10 px-4 sm:px-8">
-            <p className="font-heading text-xl sm:text-2xl text-warm-100 leading-relaxed">
+          <div className="mb-10 flex min-h-[220px] items-center">
+            <p className="max-w-4xl font-heading text-2xl italic leading-snug text-warm-100 sm:text-4xl">
               &ldquo;{quotes[current]}&rdquo;
             </p>
           </div>
 
-          <div className="flex items-center justify-center gap-6 mb-10">
+          <div className="mb-10 flex items-center gap-6">
             <button
               onClick={prev}
               className="text-warm-400 hover:text-warm-100 transition-colors p-2 text-xl"
@@ -91,7 +91,7 @@ export default function Book() {
                 await fetch('https://formspree.io/f/xdayozlz', { method: 'POST', body: data, headers: { Accept: 'application/json' } });
                 setSubmitted(true);
               }}
-              className="flex flex-col sm:flex-row gap-3 max-w-md mx-auto"
+              className="flex max-w-xl flex-col gap-3 sm:flex-row"
             >
               <input type="hidden" name="source" value="book-section" />
               <input
