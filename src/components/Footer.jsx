@@ -19,10 +19,10 @@ const secondary = [
 
 export default function Footer() {
   return (
-    <footer className="border-t border-warm-200 py-12">
-      <div className="mx-auto max-w-5xl px-6">
-        <p className="font-heading text-lg text-warm-900">Myron Melekson</p>
-        <p className="mt-1 text-sm text-muted">Aventura, FL · Community builder. Civic reporter.</p>
+    <footer className="border-t border-warm-200 py-16">
+      <div className="mx-auto max-w-6xl px-6">
+        <p className="font-heading text-2xl font-medium text-warm-900">Myron Melekson</p>
+        <p className="mt-2 text-sm text-warm-700">Aventura, Florida. Founder & CEO of Mpower.</p>
         <div className="mt-6 flex flex-wrap gap-x-5 gap-y-2">
           {primary.map((link) => (
             <a key={link.href} href={link.href} className="text-sm text-warm-700 hover:text-accent">

@@ -7,26 +7,26 @@ export default {
   theme: {
     extend: {
       colors: {
-        accent: '#1a3a2a',
-        'accent-light': '#2d5a3f',
-        // Secondary text. 5.25:1 on warm-100, the lightest surface that fails the old grays.
-        muted: '#6f6154',
+        accent: '#f0c27a',
+        'accent-light': '#f6d7a8',
+        // Secondary text on the night background. Light enough for AA.
+        muted: '#cbbfae',
         warm: {
-          50: '#faf8f5',
-          100: '#f3f0ea',
-          200: '#e8e2d8',
-          300: '#d4cbbe',
-          400: '#b8a99a',
-          500: '#9c8b7a',
-          600: '#7a6b5d',
-          700: '#5c5044',
-          800: '#3d352d',
-          900: '#1e1a16',
+          50: '#101412',
+          100: '#1a211d',
+          200: '#2c3631',
+          300: '#8d8478',
+          400: '#b3a89a',
+          500: '#cfc4b6',
+          600: '#ddd4c8',
+          700: '#e7dfd4',
+          800: '#f3ece3',
+          900: '#f8f4ee',
         }
       },
       fontFamily: {
-        heading: ['"DM Serif Display"', 'Georgia', 'serif'],
-        body: ['"DM Sans"', 'system-ui', 'sans-serif'],
+        heading: ['"Space Grotesk"', 'system-ui', 'sans-serif'],
+        body: ['"Space Grotesk"', 'system-ui', 'sans-serif'],
       },
     },
   },

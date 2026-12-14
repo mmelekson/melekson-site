@@ -2,126 +2,119 @@ import { Link } from 'react-router-dom';
 import { homeMoments } from '../data/photos';
 import { PhotoFigure } from './SitePhoto';
 
-const credentials = [
-  'Board of Directors, Greater North Miami Chamber of Commerce',
-  'Lead Instructor, Business Center Miami Entrepreneur Certificate Program',
-  'Joining Nova Southeastern University in 2027',
-];
-
-const stats = [
-  { value: '40', label: 'Attended Cohort One' },
-  { value: '24', label: 'Earned certificates' },
-  { value: '2010', label: 'Started at Arrow' },
-  { value: 'June 2026', label: 'Hack Aventura' },
-];
-
-const cards = [
+const proof = [
   {
-    title: 'Teaching',
+    label: 'Mpower',
+    text: 'Founder & CEO since 2022. AI operations and healthcare AI.',
+    href: 'https://mpowersourcing.com',
+    external: true,
+  },
+  {
+    label: 'Nova Southeastern',
+    text: 'Joining the H. Wayne Huizenga College of Business and Entrepreneurship as an adjunct in 2027.',
     href: '/teaching',
-    text: 'Cohort One of the Entrepreneur Certificate Program, and joining Nova Southeastern University in 2027.',
   },
   {
-    title: 'Healthcare AI',
-    href: '/healthcare-ai',
-    text: 'Helping practices apply AI to claims, scheduling, and admin workload, responsibly.',
+    label: 'The Business Center Miami',
+    text: 'Lead Instructor and Curriculum Lead, Entrepreneur Certificate Program (Cohort One).',
+    href: '/teaching',
   },
   {
-    title: 'Community',
+    label: 'GNMCC',
+    text: 'Board of Directors, Greater North Miami Chamber of Commerce.',
     href: '/community',
-    text: 'GNMCC board, the Aventura Tech Council, and Hack Aventura.',
+  },
+  {
+    label: 'The book',
+    text: 'Keep Building, in progress.',
+    href: '/#book',
+  },
+  {
+    label: 'Media',
+    text: 'Radio USA, August 6, 2025.',
+    href: '/media',
   },
 ];
 
-const timeline = [
-  { when: 'Aug 2010', what: 'Arrow Electronics, after Purdue' },
-  { when: '2012–2013', what: 'Independent supply-chain consulting' },
-  { when: 'Zebra', what: 'Zebra Technologies' },
-  { when: '2015–2018', what: 'Q-IT (AI/ML)' },
-  { when: '2018', what: 'Myron Consulting' },
-  { when: '2022', what: 'Formalized as Mpower Sourcing' },
-  { when: 'Jun–Aug 2026', what: 'Entrepreneur Certificate Program, Cohort One' },
-  { when: 'Board', what: 'Greater North Miami Chamber of Commerce' },
-  { when: '2027', what: 'Joining Nova Southeastern University' },
-];
+export function SpeakCta() {
+  return (
+    <section className="px-4 py-8 sm:px-6">
+      <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-8 rounded-3xl border border-warm-200 bg-warm-100 px-8 py-12 sm:flex-row sm:items-center sm:px-12">
+        <div className="max-w-xl">
+          <h2 className="font-heading text-4xl font-medium text-warm-900 sm:text-5xl">Book me to speak.</h2>
+          <p className="mt-3 text-lg leading-relaxed text-warm-700">
+            Talks and classrooms, a few at a time. The note goes straight to me.
+          </p>
+        </div>
+        <Link
+          to="/contact"
+          className="inline-flex shrink-0 rounded-full bg-accent px-7 py-4 text-sm font-medium text-warm-50 transition-colors hover:bg-accent-light"
+        >
+          Book me to speak
+        </Link>
+      </div>
+    </section>
+  );
+}
 
 export default function HomeStory() {
   return (
     <>
-      <section className="border-y border-warm-200 bg-white">
-        <div className="mx-auto flex max-w-5xl flex-col gap-3 px-6 py-6 sm:flex-row sm:flex-wrap sm:items-baseline sm:gap-x-8 sm:gap-y-2">
-          {credentials.map((item) => (
-            <p key={item} className="text-sm leading-snug text-warm-700">
-              {item}
-            </p>
-          ))}
-          <p className="text-sm leading-snug text-warm-700">
-            Founder & CEO of Mpower (founded 2022).{' '}
-            <a className="text-accent hover:underline" href="https://mpowersourcing.com" target="_blank" rel="noopener noreferrer">mpowersourcing.com</a>
-            {' · '}
-            <a className="text-accent hover:underline" href="https://mpoweragents.ai" target="_blank" rel="noopener noreferrer">mpoweragents.ai</a>
+      <section className="px-4 py-8 sm:px-6">
+        <div className="mx-auto max-w-6xl rounded-3xl border border-warm-200 bg-warm-100 px-8 py-12 sm:px-12">
+          <p className="text-sm font-medium text-accent">The work</p>
+          <p className="mt-4 max-w-4xl font-heading text-3xl font-medium leading-snug text-warm-900 sm:text-5xl">
+            South Florida businesses and healthcare practices need AI that does the work. I build it at Mpower. Then I teach it.
+          </p>
+          <p className="mt-6 max-w-2xl text-lg leading-relaxed text-warm-700">
+            Claims, scheduling, and the admin load inside a practice. That is the work. The class comes after.
           </p>
         </div>
       </section>
 
-      <section className="py-16">
-        <div className="mx-auto max-w-5xl px-6">
-          <h2 className="font-heading text-3xl text-warm-900">What I work on</h2>
-          <div className="mt-8 grid gap-4 md:grid-cols-3">
-            {cards.map((card) => (
-              <Link
-                key={card.href}
-                to={card.href}
-                className="rounded-2xl border border-warm-200 bg-white p-6 transition-colors hover:border-accent"
-              >
-                <h3 className="font-heading text-2xl text-warm-900">{card.title}</h3>
-                <p className="mt-3 text-sm leading-relaxed text-warm-600">{card.text}</p>
+      <section className="px-4 sm:px-6">
+        <div className="mx-auto grid max-w-6xl gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {proof.map((item) => {
+            const className = 'block rounded-3xl border border-warm-200 bg-warm-100 p-6 transition-colors hover:border-accent';
+            const inner = (
+              <>
+                <p className="text-sm font-medium text-accent">{item.label}</p>
+                <p className="mt-3 text-lg leading-snug text-warm-900">{item.text}</p>
+              </>
+            );
+            return item.external ? (
+              <a key={item.label} className={className} href={item.href} target="_blank" rel="noopener noreferrer">
+                {inner}
+              </a>
+            ) : (
+              <Link key={item.label} className={className} to={item.href}>
+                {inner}
               </Link>
-            ))}
-          </div>
+            );
+          })}
         </div>
       </section>
 
-      <section className="bg-warm-50 py-16">
-        <div className="mx-auto max-w-5xl px-6">
-          <h2 className="font-heading text-3xl text-warm-900">Moments</h2>
-          <div className="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-3">
-            {homeMoments.map((photo) => (
-              <PhotoFigure
-                key={photo.id}
-                photo={photo}
-                sizes="(min-width: 640px) 320px, 100vw"
-                frame="aspect-[3/2]"
-                imgClassName="object-center"
-              />
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="bg-accent text-warm-50">
-        <div className="mx-auto grid max-w-5xl grid-cols-2 gap-6 px-6 py-10 md:grid-cols-4">
-          {stats.map((stat) => (
-            <div key={stat.label}>
-              <p className="font-heading text-3xl">{stat.value}</p>
-              <p className="mt-1 text-sm text-warm-100">{stat.label}</p>
-            </div>
+      <section className="px-4 py-4 sm:px-6">
+        <div className="mx-auto grid max-w-6xl gap-4 md:grid-cols-3">
+          {homeMoments.map((photo) => (
+            <PhotoFigure
+              key={photo.id}
+              photo={photo}
+              sizes="(min-width: 768px) 30vw, 100vw"
+              frame="aspect-[3/2]"
+              imgClassName="object-center"
+            />
           ))}
         </div>
       </section>
 
-      <section className="bg-white py-16">
-        <div className="mx-auto max-w-5xl px-6">
-          <h2 className="font-heading text-3xl text-warm-900">Career</h2>
-          <ol className="mt-8 max-w-3xl space-y-5 border-l border-warm-200 pl-6">
-            {timeline.map((item) => (
-              <li key={item.when + item.what} className="relative">
-                <span className="absolute -left-[1.65rem] top-1.5 h-2.5 w-2.5 rounded-full bg-accent" />
-                <p className="text-xs font-medium uppercase tracking-wide text-muted">{item.when}</p>
-                <p className="text-warm-800">{item.what}</p>
-              </li>
-            ))}
-          </ol>
+      <section className="px-4 py-8 sm:px-6">
+        <div className="mx-auto max-w-6xl rounded-3xl border border-warm-200 bg-warm-100 px-8 py-12 sm:px-12">
+          <h2 className="font-heading text-3xl font-medium text-warm-900">How I got here</h2>
+          <p className="mt-5 max-w-3xl text-lg leading-relaxed text-warm-700">
+            Purdue, then Arrow Electronics in 2010. Independent supply-chain consulting. Zebra. I co-founded Q-IT from 2015 to 2018, ran Myron Consulting, and founded Mpower in 2022.
+          </p>
         </div>
       </section>
     </>

@@ -50,8 +50,8 @@ export default function Nav() {
   const isActive = (href) => (href === '/writing' ? pathname.startsWith('/writing') : pathname === href);
 
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 border-b border-warm-200 bg-warm-50/95 backdrop-blur-sm">
-      <div className="mx-auto flex max-w-5xl items-center justify-between gap-4 px-6 py-3">
+    <nav className="fixed top-0 left-0 right-0 z-50 border-b border-warm-200 bg-warm-50/85 backdrop-blur-md">
+      <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-6 py-3">
         <a href="/" onClick={(event) => go(event, '/')} className="flex items-center gap-3 shrink-0">
           <img src="/favicon.svg" alt="" className="h-7 w-7 rounded-md object-contain" />
           <span className="font-heading text-xl text-warm-900">Myron Melekson</span>
@@ -78,7 +78,7 @@ export default function Nav() {
                 </button>
                 {civicOpen && (
                   <div className="absolute right-0 top-full z-10 pt-2">
-                    <div role="menu" className="min-w-64 rounded-xl border border-warm-200 bg-white py-2 shadow-sm">
+                    <div role="menu" className="min-w-64 rounded-2xl border border-warm-200 bg-warm-100 py-2 shadow-sm">
                       {item.children.map((child) => (
                         <a
                           key={child.href}

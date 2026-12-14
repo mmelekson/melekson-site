@@ -2,10 +2,10 @@ import { useEffect } from 'react';
 import { OG_IMAGE } from '../lib/posts';
 
 const defaults = {
-  title: 'Myron Melekson — Aventura community builder and civic reporter',
-  description: 'Myron Melekson is an Aventura community builder, a voice on AI and the economy, and a fact-first civic reporter.',
-  ogTitle: 'Myron Melekson — Aventura community builder and civic reporter',
-  ogDescription: 'Aventura community builder. A voice on AI and the economy. Fact-first civic reporting.',
+  title: 'Myron Melekson — Practical AI for South Florida businesses and healthcare',
+  description: 'Myron Melekson, founder of Mpower, builds practical AI for South Florida businesses and healthcare practices, and teaches that work.',
+  ogTitle: 'Myron Melekson — Practical AI for South Florida businesses and healthcare',
+  ogDescription: 'Myron Melekson, founder of Mpower, builds practical AI for South Florida businesses and healthcare practices, and teaches that work.',
   ogUrl: 'https://melekson.com',
   ogImage: OG_IMAGE,
   ogType: 'website',

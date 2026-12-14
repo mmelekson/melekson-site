@@ -52,7 +52,7 @@ export default function ContactPage() {
         </p>
 
         <div className="grid gap-8 md:grid-cols-2">
-          <div className="fade-in bg-white border border-warm-200 rounded-xl p-6">
+          <div className="fade-in panel">
             <h2 className="font-heading text-2xl text-warm-900 mb-2">Send a note</h2>
             <p className="text-warm-600 text-sm leading-relaxed mb-5">
               Name, email, and a message. It comes straight to me.
@@ -90,7 +90,7 @@ export default function ContactPage() {
             )}
           </div>
 
-          <div className="fade-in bg-white border border-warm-200 rounded-xl p-6">
+          <div className="fade-in panel">
             <h2 className="font-heading text-2xl text-warm-900 mb-2">Aventura Civic Brief</h2>
             <p className="text-warm-600 text-sm leading-relaxed mb-5">
               A short note within 72 hours of each Aventura City Commission meeting: the item, the motion, the vote by member, and links to the minutes and video.{' '}

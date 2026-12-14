@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom';
 import { useFadeIn } from '../hooks/useFadeIn';
 import { useSEO } from '../hooks/useSEO';
 import JsonLd from './JsonLd';
-import { aboutCouple, aboutDesk, careerPhotos } from '../data/photos';
+import { aboutCouple, careerPhotos } from '../data/photos';
 import { PhotoFigure, SitePhoto } from './SitePhoto';
 
 const faqSchema = {
@@ -63,8 +63,8 @@ const faqSchema = {
 export default function AboutPage() {
   const ref = useFadeIn();
   useSEO({
-    title: 'About Myron Melekson — Aventura community builder',
-    description: 'Myron Melekson is an Aventura community builder and civic reporter. Board of Directors, Greater North Miami Chamber of Commerce. MBA, Technion. BS, Purdue. Yale certificate in Behavioral Economics.',
+    title: 'About Myron Melekson — Founder of Mpower',
+    description: 'Myron Melekson, founder of Mpower, builds practical AI for South Florida businesses and healthcare practices, and teaches that work.',
     ogUrl: 'https://melekson.com/about',
   });
 
@@ -145,24 +145,13 @@ export default function AboutPage() {
 
             <div>
               <h2 className="font-heading text-2xl text-warm-900 mb-4">Credentials</h2>
-              <div className="flex flex-col gap-6 sm:flex-row sm:items-start">
-              <ul className="space-y-2 text-warm-600 flex-1">
+              <ul className="space-y-2 text-warm-600">
                 <li className="flex items-center gap-3"><span className="w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0" />MBA — Technion — Israel Institute of Technology</li>
                 <li className="flex items-center gap-3"><span className="w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0" />BS — Purdue University</li>
                 <li className="flex items-center gap-3"><span className="w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0" />Behavioral Economics Certificate — Yale School of Management</li>
                 <li className="flex items-start gap-3"><span className="mt-2 w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0" />Lead Instructor and Curriculum Lead, Entrepreneur Certificate Program (Cohort One), The Business Center Miami</li>
                 <li className="flex items-start gap-3"><span className="mt-2 w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0" />Board of Directors, Greater North Miami Chamber of Commerce</li>
               </ul>
-              <figure className="w-36 shrink-0">
-                <SitePhoto
-                  id={aboutDesk.id}
-                  alt={aboutDesk.alt}
-                  sizes="144px"
-                  className="h-auto w-full rounded-2xl bg-warm-100"
-                />
-                <figcaption className="mt-2 text-sm text-warm-700">{aboutDesk.caption}</figcaption>
-              </figure>
-              </div>
             </div>
 
             <div>

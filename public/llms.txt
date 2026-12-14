@@ -53,7 +53,7 @@
 
 ## Pages
 
-- [Home](https://melekson.com/) — Aventura community builder, a voice on AI and the economy, and a fact-first civic reporter. Founder & CEO of Mpower.
+- [Home](https://melekson.com/) — Practical AI for South Florida businesses and healthcare. Founder of Mpower. Teacher.
 - [About](https://melekson.com/about) — Background, education, credentials, and location. Board of Directors, Greater North Miami Chamber of Commerce.
 - [Teaching](https://melekson.com/teaching) — Joining Nova Southeastern University as adjunct faculty in 2027, and Cohort One of the Entrepreneur Certificate Program at The Business Center Miami.
 - [Healthcare AI](https://melekson.com/healthcare-ai) — A focus area: helping healthcare practices and groups apply AI to operations such as claims, scheduling, and admin workload, responsibly.

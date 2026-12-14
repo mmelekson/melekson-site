@@ -14,7 +14,7 @@ const SITE = 'https://melekson.com';
 const DEFAULT_IMAGE = `${SITE}/og/default.png`;
 const DEFAULT_IMAGE_ALT = 'Myron Melekson, Founder and CEO of Mpower';
 const DEFAULT_DESCRIPTION =
-  'Myron Melekson is an Aventura community builder, a voice on AI and the economy, and a fact-first civic reporter. Board of Directors, Greater North Miami Chamber of Commerce.';
+  'Myron Melekson, founder of Mpower, builds practical AI for South Florida businesses and healthcare practices, and teaches that work.';
 
 function shellTemplate(html) {
   const start = html.indexOf('<div id="root">');
@@ -118,9 +118,9 @@ function writeRoute(path, html) {
 const routes = [
   {
     path: '/',
-    expect: ['What I work on', 'Founder & CEO of Mpower (founded 2022)', 'Board of Directors, Greater North Miami Chamber of Commerce', '40', '24', 'Healthcare AI'],
+    expect: ['I build the AI I teach.', 'Founder & CEO since 2022', 'Lead Instructor and Curriculum Lead', 'Board of Directors, Greater North Miami Chamber of Commerce', 'Arrow Electronics', 'Book me to speak.'],
     meta: {
-      title: 'Myron Melekson — Aventura community builder and civic reporter',
+      title: 'Myron Melekson — Practical AI for South Florida businesses and healthcare',
       description: DEFAULT_DESCRIPTION,
       canonical: `${SITE}/`,
     },
@@ -129,9 +129,9 @@ const routes = [
     path: '/about',
     expect: ['Greater North Miami Chamber of Commerce', 'Zebra Technologies', 'founded 2022', 'mpoweragents.ai', 'wonderful wife, two boys, and a dog', 'FAQPage', 'hosted at Picadillo in North Miami'],
     meta: {
-      title: 'About Myron Melekson — Aventura community builder',
+      title: 'About Myron Melekson — Founder of Mpower',
       description:
-        'Myron Melekson is an Aventura community builder and civic reporter. Board of Directors, Greater North Miami Chamber of Commerce. MBA, Technion. BS, Purdue. Yale certificate in Behavioral Economics.',
+        'Myron Melekson, founder of Mpower, builds practical AI for South Florida businesses and healthcare practices, and teaches that work.',
       canonical: `${SITE}/about`,
     },
   },
