@@ -68,7 +68,7 @@ export default function Projects() {
         <h2 className="fade-in font-heading text-3xl sm:text-4xl text-warm-900 mb-2">
           {projects.heading}
         </h2>
-        <p className="fade-in text-warm-500 mb-8 text-lg">
+        <p className="fade-in text-muted mb-8 text-lg">
           {projects.subheading}
         </p>
 
@@ -107,7 +107,7 @@ export default function Projects() {
                 ) : null}
                 <div className="flex-1">
                   <div className="flex items-center gap-3 mb-2">
-                    <span className="text-xs font-medium uppercase tracking-wider text-warm-400">
+                    <span className="text-xs font-medium uppercase tracking-wider text-muted">
                       {project.label}
                     </span>
                     <span

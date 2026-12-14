@@ -9,6 +9,8 @@ export default {
       colors: {
         accent: '#1a3a2a',
         'accent-light': '#2d5a3f',
+        // Secondary text. 5.25:1 on warm-100, the lightest surface that fails the old grays.
+        muted: '#6f6154',
         warm: {
           50: '#faf8f5',
           100: '#f3f0ea',

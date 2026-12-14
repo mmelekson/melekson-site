@@ -23,11 +23,11 @@ export default function UpdatesPage() {
   return (
     <section className="min-h-screen pt-32 pb-20 bg-warm-50" ref={ref}>
         <div className="max-w-3xl mx-auto px-6">
-          <p className="fade-in text-sm font-medium text-warm-500 mb-3 tracking-wide uppercase">Updates</p>
+          <p className="fade-in text-sm font-medium text-muted mb-3 tracking-wide uppercase">Updates</p>
           <h1 className="fade-in font-heading text-4xl sm:text-5xl text-warm-900 mb-3">
             {updates.heading}
           </h1>
-          <p className="fade-in text-warm-500 mb-12 text-lg">
+          <p className="fade-in text-muted mb-12 text-lg">
             {updates.subheading}
           </p>
 
@@ -39,7 +39,7 @@ export default function UpdatesPage() {
               >
                 <div className="absolute -left-[5px] top-1.5 w-2 h-2 rounded-full bg-accent" />
                 <div className="flex items-center gap-3 mb-1">
-                  <span className="text-sm text-warm-400">{item.date}</span>
+                  <span className="text-sm text-muted">{item.date}</span>
                   <span className={`text-xs font-medium px-2.5 py-0.5 rounded-full ${categoryColor[item.category] || 'bg-warm-100 text-warm-600'}`}>
                     {item.category}
                   </span>

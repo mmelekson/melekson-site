@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { content } from '../data/content';
+import { postsNewestFirst } from '../lib/posts';
 import { useFadeIn } from '../hooks/useFadeIn';
 import { useSEO } from '../hooks/useSEO';
 
@@ -23,23 +24,23 @@ export default function WritingPage() {
   return (
     <section className="min-h-screen pt-32 pb-20 bg-warm-50" ref={ref}>
       <div className="max-w-5xl mx-auto px-6">
-        <p className="fade-in text-sm font-medium text-warm-500 mb-3 tracking-wide uppercase">Writing</p>
+        <p className="fade-in text-sm font-medium text-muted mb-3 tracking-wide uppercase">Writing</p>
         <h1 className="fade-in font-heading text-4xl sm:text-5xl text-warm-900 mb-3">
           {writing.heading}
         </h1>
-        <p className="fade-in text-warm-500 mb-12 text-lg">
+        <p className="fade-in text-muted mb-12 text-lg">
           {writing.subheading}
         </p>
 
         <div className="grid md:grid-cols-2 gap-6">
-          {writing.posts.map((post) => (
+          {postsNewestFirst(writing.posts).map((post) => (
             <Link
               key={post.slug}
               to={`/writing/${post.slug}`}
               className="fade-in group block bg-white rounded-xl p-6 border border-warm-200 hover:border-accent/40 hover:shadow-sm transition-all"
             >
               <div className="flex items-center gap-3 mb-3">
-                <span className="text-sm text-warm-400">{post.date}</span>
+                <span className="text-sm text-muted">{post.date}</span>
                 <span className={`text-xs font-medium px-2.5 py-0.5 rounded-full ${categoryColor[post.category] || 'bg-warm-100 text-warm-600'}`}>
                   {post.category}
                 </span>

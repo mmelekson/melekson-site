@@ -14,7 +14,7 @@ export default function HealthcareAiPage() {
   return (
     <section className="min-h-screen pt-40 pb-20 bg-warm-50" ref={ref}>
       <div className="max-w-3xl mx-auto px-6">
-        <p className="fade-in text-sm font-medium text-warm-500 mb-3 tracking-wide uppercase">Focus</p>
+        <p className="fade-in text-sm font-medium text-muted mb-3 tracking-wide uppercase">Focus</p>
         <h1 className="fade-in font-heading text-4xl sm:text-5xl text-warm-900 mb-4">Healthcare AI</h1>
         <div className="fade-in space-y-4 text-warm-700 text-lg leading-relaxed">
           <p>
@@ -25,7 +25,7 @@ export default function HealthcareAiPage() {
           </p>
         </div>
         {/* TODO(myron): Add any public talks or case studies you want listed. None are published here until you name them. */}
-        <p className="fade-in mt-10 text-sm text-warm-500">
+        <p className="fade-in mt-10 text-sm text-muted">
           <Link to="/teaching" className="text-accent hover:underline">Teaching</Link>
           {' · '}
           <Link to="/contact" className="text-accent hover:underline">Contact</Link>

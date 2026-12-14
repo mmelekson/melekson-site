@@ -11,7 +11,7 @@ export default function Clients() {
         <h2 className="fade-in font-heading text-3xl sm:text-4xl text-warm-900 mb-2">
           {clients.heading}
         </h2>
-        <p className="fade-in text-warm-500 mb-10 text-lg">
+        <p className="fade-in text-muted mb-10 text-lg">
           {clients.subheading}
         </p>
 
@@ -37,7 +37,7 @@ export default function Clients() {
               <p className="text-warm-600 text-sm leading-relaxed mb-3">
                 {client.description}
               </p>
-              <p className="text-xs text-warm-400">{client.period}</p>
+              <p className="text-xs text-muted">{client.period}</p>
             </div>
           ))}
         </div>

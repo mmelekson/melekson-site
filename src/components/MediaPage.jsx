@@ -52,11 +52,11 @@ export default function MediaPage() {
     <>
     <section className="min-h-screen pt-32 pb-20 bg-warm-50" ref={ref}>
       <div className="max-w-5xl mx-auto px-6">
-        <p className="fade-in text-sm font-medium text-warm-500 mb-3 tracking-wide uppercase">Archive</p>
+        <p className="fade-in text-sm font-medium text-muted mb-3 tracking-wide uppercase">Archive</p>
         <h1 className="fade-in font-heading text-4xl sm:text-5xl text-warm-900 mb-3">
           {media.heading}
         </h1>
-        <p className="fade-in text-warm-500 mb-12 text-lg max-w-2xl">
+        <p className="fade-in text-muted mb-12 text-lg max-w-2xl">
           {media.subheading}
         </p>
 
@@ -91,13 +91,13 @@ export default function MediaPage() {
               <div className="p-5">
                 <div className="flex items-center gap-2 mb-2">
                   <span className="text-accent">{typeIcon[item.type]}</span>
-                  <span className="text-xs font-medium uppercase tracking-wider text-warm-400">
+                  <span className="text-xs font-medium uppercase tracking-wider text-muted">
                     {typeLabel[item.type] || item.type}
                   </span>
-                  {item.date && <span className="text-xs text-warm-300">&middot; {item.date}</span>}
+                  {item.date && <span className="text-xs text-muted">&middot; {item.date}</span>}
                 </div>
                 <h3 className="font-heading text-lg text-warm-900 mb-1">{item.title}</h3>
-                {item.show && <p className="text-sm text-warm-500 mb-2">{item.show}</p>}
+                {item.show && <p className="text-sm text-muted mb-2">{item.show}</p>}
                 {item.description && <p className="text-sm text-warm-600 leading-relaxed mb-3">{item.description}</p>}
                 {item.url && (
                   <a

@@ -22,15 +22,15 @@ export default function About() {
         <div className="fade-in mt-10 grid grid-cols-3 gap-4 border-t border-warm-200 pt-10 mb-8">
           <div>
             <p className="font-heading text-3xl text-accent">20+</p>
-            <p className="text-sm text-warm-500 mt-1">Years building</p>
+            <p className="text-sm text-muted mt-1">Years building</p>
           </div>
           <div>
             <p className="font-heading text-3xl text-accent">GNMCC</p>
-            <p className="text-sm text-warm-500 mt-1">Board of Directors</p>
+            <p className="text-sm text-muted mt-1">Board of Directors</p>
           </div>
           <div>
             <p className="font-heading text-3xl text-accent">5+</p>
-            <p className="text-sm text-warm-500 mt-1">Networking groups</p>
+            <p className="text-sm text-muted mt-1">Networking groups</p>
           </div>
         </div>
 

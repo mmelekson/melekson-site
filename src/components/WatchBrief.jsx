@@ -150,10 +150,10 @@ export default function WatchBrief() {
   return (
     <article className="min-h-screen pt-28 pb-20">
       <div className="max-w-3xl mx-auto px-6">
-        <Link to="/aventura-watch" className="inline-flex text-sm text-warm-500 hover:text-accent mb-8">
+        <Link to="/aventura-watch" className="inline-flex text-sm text-muted hover:text-accent mb-8">
           &larr; Aventura Watch
         </Link>
-        <p className="text-sm text-warm-400 mb-8">{brief.date}</p>
+        <p className="text-sm text-muted mb-8">{brief.date}</p>
         <BriefBody markdown={brief.body} />
       </div>
     </article>

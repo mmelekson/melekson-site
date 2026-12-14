@@ -28,7 +28,7 @@ export default function TeachingPage() {
   return (
     <section className="min-h-screen pt-40 pb-20 bg-warm-50" ref={ref}>
       <div className="max-w-3xl mx-auto px-6">
-        <p className="fade-in text-sm font-medium text-warm-500 mb-3 tracking-wide uppercase">Teaching</p>
+        <p className="fade-in text-sm font-medium text-muted mb-3 tracking-wide uppercase">Teaching</p>
         <h1 className="fade-in font-heading text-4xl sm:text-5xl text-warm-900 mb-4">Teaching</h1>
         <p className="fade-in text-warm-600 text-lg leading-relaxed mb-10">
           Classroom work and a certificate program for entrepreneurs in North Miami.
@@ -57,15 +57,15 @@ export default function TeachingPage() {
             <div className="mt-6 grid grid-cols-3 gap-3">
               <div className="rounded-xl bg-warm-50 p-4">
                 <p className="font-heading text-3xl text-accent">40</p>
-                <p className="mt-1 text-xs text-warm-500">Attended at least one session</p>
+                <p className="mt-1 text-xs text-muted">Attended at least one session</p>
               </div>
               <div className="rounded-xl bg-warm-50 p-4">
                 <p className="font-heading text-3xl text-accent">24</p>
-                <p className="mt-1 text-xs text-warm-500">Earned certificates</p>
+                <p className="mt-1 text-xs text-muted">Earned certificates</p>
               </div>
               <div className="rounded-xl bg-warm-50 p-4">
                 <p className="font-heading text-2xl text-accent">Aug 31</p>
-                <p className="mt-1 text-xs text-warm-500">Pitch & Launch Day, 2026</p>
+                <p className="mt-1 text-xs text-muted">Pitch & Launch Day, 2026</p>
               </div>
             </div>
             <p className="text-warm-700 leading-relaxed mt-4">
@@ -91,7 +91,7 @@ export default function TeachingPage() {
 
         <PhotoGallery items={content.photos.teaching} />
 
-        <p className="fade-in mt-10 text-sm text-warm-500">
+        <p className="fade-in mt-10 text-sm text-muted">
           <Link to="/community" className="text-accent hover:underline">Community</Link>
           {' · '}
           <Link to="/healthcare-ai" className="text-accent hover:underline">Healthcare AI</Link>

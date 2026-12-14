@@ -99,7 +99,7 @@ export default function Book() {
                 name="email"
                 placeholder="Your email"
                 required
-                className="flex-1 px-4 py-2.5 rounded-lg border border-warm-600 bg-warm-800 text-warm-100 text-sm focus:outline-none focus:border-warm-400 placeholder:text-warm-500"
+                className="flex-1 px-4 py-2.5 rounded-lg border border-warm-600 bg-warm-800 text-warm-100 text-sm focus:outline-none focus:border-warm-400 placeholder:text-warm-300"
               />
               <select
                 name="interest"

@@ -159,7 +159,7 @@ export const content = {
         name: "Hack Aventura",
         icon: "zap",
         description:
-          "Ran in June 2026 with Aventura Charter High School.",
+          "Hack Aventura (June 2026) was a Don Soffer Aventura High School hackathon hosted at Picadillo in North Miami.",
         link: null,
         link_label: null,
         status: "June 2026",
@@ -230,7 +230,7 @@ export const content = {
         date: "June 2026",
         category: "Event",
         title: "Hack Aventura",
-        body: "Ran in June 2026 with Aventura Charter High School.",
+        body: "Hack Aventura (June 2026) was a Don Soffer Aventura High School hackathon hosted at Picadillo in North Miami.",
         link: null,
       },
       {
@@ -362,7 +362,7 @@ export const content = {
           "Aventura doesn't lack resources. It has money, density, business activity, and a highly educated population. What it lacks is a connective tissue for the people here who are building things with technology.",
           "There's no regular gathering place for founders. No pipeline for students who want to learn how to build. No civic identity around innovation.",
           "I've been working to change that through the Aventura Marketing Council, and it's becoming something real. We're building what I think of as a civic tech ecosystem — not a startup accelerator, not a coworking space, but a community infrastructure. Hackathons for high school students. A tech council for local founders and operators. Mentorship that doesn't require anyone to get on a plane to find it.",
-          "The first test of this was Hack Aventura, which ran in June 2026 with Aventura Charter High School.",
+          "The first test of this was Hack Aventura (June 2026), a Don Soffer Aventura High School hackathon hosted at Picadillo in North Miami.",
           "I believe the communities worth living in are the ones people actively build. Aventura has everything it needs to be a serious tech city. It just needs people who are willing to put in the work to make it one.",
           "That's what I'm doing here.",
         ],
@@ -457,8 +457,8 @@ export const content = {
         excerpt: "I didn't start Hack Aventura because it was a good idea. I started it because I looked around at what we had in Aventura for young builders and found almost nothing.",
         body: [
           "I didn't start Hack Aventura because it was a good idea. I started it because I looked around at what we had in Aventura for young builders and found almost nothing.",
-          "The city has real talent. Don Sofer has students who are sharp, motivated, and hungry. But there was no event, no community, no venue for them to build something real — not a school project, not a competition rubric, but an actual product with actual stakes.",
-          "Hack Aventura ran in June 2026 with Aventura Charter High School.",
+          "The city has real talent. Don Soffer Aventura High School has students who are sharp, motivated, and hungry. But there was no event, no community, no venue for them to build something real — not a school project, not a competition rubric, but an actual product with actual stakes.",
+          "Hack Aventura (June 2026) was a Don Soffer Aventura High School hackathon hosted at Picadillo in North Miami.",
           "This is what the Aventura tech ecosystem needs to start with — not a tech park or a grant program, but a room full of teenagers building.",
         ],
       },

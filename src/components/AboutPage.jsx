@@ -1,7 +1,7 @@
-import { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { useFadeIn } from '../hooks/useFadeIn';
 import { useSEO } from '../hooks/useSEO';
+import JsonLd from './JsonLd';
 
 const faqSchema = {
   "@context": "https://schema.org",
@@ -20,7 +20,7 @@ const faqSchema = {
       "name": "What community roles does Myron Melekson hold?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Myron Melekson serves on the Board of Directors, Greater North Miami Chamber of Commerce. He is a member of the Aventura Marketing Council / Chamber of Commerce and the Russian-Speaking American Chamber of South Florida, and a champion of the Aventura Tech Council. Hack Aventura ran in June 2026 with Aventura Charter High School. He also founded Mpower in 2022 (mpowersourcing.com and mpoweragents.ai)."
+        "text": "Myron Melekson serves on the Board of Directors, Greater North Miami Chamber of Commerce. He is a member of the Aventura Marketing Council / Chamber of Commerce and the Russian-Speaking American Chamber of South Florida, and a champion of the Aventura Tech Council. Hack Aventura (June 2026) was a Don Soffer Aventura High School hackathon hosted at Picadillo in North Miami. He also founded Mpower in 2022 (mpowersourcing.com and mpoweragents.ai)."
       }
     },
     {
@@ -66,22 +66,11 @@ export default function AboutPage() {
     ogUrl: 'https://melekson.com/about',
   });
 
-  useEffect(() => {
-    const script = document.createElement('script');
-    script.type = 'application/ld+json';
-    script.id = 'faq-schema';
-    script.textContent = JSON.stringify(faqSchema);
-    document.head.appendChild(script);
-    return () => {
-      const el = document.getElementById('faq-schema');
-      if (el) el.remove();
-    };
-  }, []);
-
   return (
     <section className="min-h-screen pt-32 pb-20 bg-warm-50" ref={ref}>
+        <JsonLd data={faqSchema} />
         <div className="max-w-3xl mx-auto px-6">
-          <p className="fade-in text-sm font-medium text-warm-500 mb-3 tracking-wide uppercase">About</p>
+          <p className="fade-in text-sm font-medium text-muted mb-3 tracking-wide uppercase">About</p>
           <h1 className="fade-in font-heading text-4xl sm:text-5xl text-warm-900 mb-8">
             Myron Melekson
           </h1>
@@ -107,7 +96,7 @@ export default function AboutPage() {
               <h2 className="font-heading text-2xl text-warm-900 mb-4">What I Do</h2>
               <div className="space-y-4 text-warm-600 leading-relaxed">
                 <p>I live in Aventura and serve on the board of the Greater North Miami Chamber of Commerce. I work with founders, students, and neighbors on the civic life of this city, including a fact-first record of local government.</p>
-                <p>Hack Aventura ran in June 2026 with Aventura Charter High School. Community roles are listed on the <Link to="/community" className="text-accent hover:underline">community page</Link>.</p>
+                <p>Hack Aventura (June 2026) was a Don Soffer Aventura High School hackathon hosted at Picadillo in North Miami. Community roles are listed on the <Link to="/community" className="text-accent hover:underline">community page</Link>.</p>
                 <p>Founder & CEO of Mpower (founded 2022). <a href="https://mpowersourcing.com" className="text-accent hover:underline" target="_blank" rel="noopener noreferrer">mpowersourcing.com</a> · <a href="https://mpoweragents.ai" className="text-accent hover:underline" target="_blank" rel="noopener noreferrer">mpoweragents.ai</a></p>
               </div>
             </div>
@@ -153,7 +142,7 @@ export default function AboutPage() {
               </a>
               <Link
                 to="/"
-                className="inline-flex items-center gap-2 text-warm-500 hover:text-accent text-sm font-medium transition-colors pt-2.5"
+                className="inline-flex items-center gap-2 text-muted hover:text-accent text-sm font-medium transition-colors pt-2.5"
               >
                 &larr; Back home
               </Link>

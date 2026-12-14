@@ -6,6 +6,7 @@ const items = [
   { label: 'Teaching', href: '/teaching' },
   { label: 'Healthcare AI', href: '/healthcare-ai' },
   { label: 'Community', href: '/community' },
+  { label: 'Writing', href: '/writing' },
   {
     label: 'Civic',
     children: [
@@ -46,6 +47,8 @@ export default function Nav() {
 
   const civicActive = items.find((item) => item.children)?.children.some((child) => child.href === pathname);
 
+  const isActive = (href) => (href === '/writing' ? pathname.startsWith('/writing') : pathname === href);
+
   return (
     <nav className="fixed top-0 left-0 right-0 z-50 border-b border-warm-200 bg-warm-50/95 backdrop-blur-sm">
       <div className="mx-auto flex max-w-5xl items-center justify-between gap-4 px-6 py-3">
@@ -82,7 +85,7 @@ export default function Nav() {
                           href={child.href}
                           role="menuitem"
                           onClick={(event) => go(event, child.href)}
-                          className={`block px-4 py-2 text-sm hover:bg-warm-50 ${pathname === child.href ? 'text-accent' : 'text-warm-700'}`}
+                          className={`block px-4 py-2 text-sm hover:bg-warm-50 ${isActive(child.href) ? 'text-accent' : 'text-warm-700'}`}
                         >
                           {child.label}
                         </a>
@@ -96,7 +99,7 @@ export default function Nav() {
                 key={item.href}
                 href={item.href}
                 onClick={(event) => go(event, item.href)}
-                className={linkClass(pathname === item.href)}
+                className={linkClass(isActive(item.href))}
               >
                 {item.label}
               </a>
@@ -126,13 +129,13 @@ export default function Nav() {
           {items.map((item) =>
             item.children ? (
               <div key={item.label} className="pt-2">
-                <p className="text-xs font-medium uppercase tracking-wide text-warm-400">Civic</p>
+                <p className="text-xs font-medium uppercase tracking-wide text-muted">Civic</p>
                 {item.children.map((child) => (
                   <a
                     key={child.href}
                     href={child.href}
                     onClick={(event) => go(event, child.href)}
-                    className={`block py-2 pl-3 text-sm ${pathname === child.href ? 'text-accent' : 'text-warm-700'}`}
+                    className={`block py-2 pl-3 text-sm ${isActive(child.href) ? 'text-accent' : 'text-warm-700'}`}
                   >
                     {child.label}
                   </a>
@@ -143,7 +146,7 @@ export default function Nav() {
                 key={item.href}
                 href={item.href}
                 onClick={(event) => go(event, item.href)}
-                className={`block py-2 text-sm ${pathname === item.href ? 'text-accent' : 'text-warm-700'}`}
+                className={`block py-2 text-sm ${isActive(item.href) ? 'text-accent' : 'text-warm-700'}`}
               >
                 {item.label}
               </a>
